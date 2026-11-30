@@ -2,242 +2,128 @@
   "meta": {
     "date": "2026-11-19",
     "data_date": "2026-11-18",
-    "generated_at": "2026-11-19 08:13",
+    "generated_at": "2026-11-30 08:33",
     "title": "A股盘前量价异动扫描 2026-11-19（基于2026-11-18行情）"
   },
   "sentiment": {
     "short": {
-      "score": 36.0,
+      "score": 36,
       "label": "偏弱",
       "color": null,
       "components": [
         {
-          "key": "zt",
           "name": "涨停家数",
-          "value": 41.0,
-          "unit": "家",
-          "weight": 0.2,
-          "score": 27.9,
-          "n_hist": 36
+          "value_raw": "41家",
+          "score": 28,
+          "weight_raw": "20%",
+          "extra": ""
         },
         {
-          "key": "dt",
           "name": "跌停家数",
-          "value": 40.0,
-          "unit": "家",
-          "weight": 0.15,
-          "score": 17.7,
-          "n_hist": 36
+          "value_raw": "40家",
+          "score": 18,
+          "weight_raw": "15%",
+          "extra": ""
         },
         {
-          "key": "zbl",
           "name": "炸板率",
-          "value": 36.92,
-          "unit": "%",
-          "weight": 0.15,
-          "score": 28.6,
-          "n_hist": 36
+          "value_raw": "36.92%",
+          "score": 29,
+          "weight_raw": "15%",
+          "extra": ""
         },
         {
-          "key": "height",
           "name": "最高连板",
-          "value": 4.0,
-          "unit": "板",
-          "weight": 0.15,
-          "score": 35.9,
-          "n_hist": 36
+          "value_raw": "4板",
+          "score": 36,
+          "weight_raw": "15%",
+          "extra": ""
         },
         {
-          "key": "premium",
           "name": "昨日涨停溢价",
-          "value": 1.572,
-          "unit": "%",
-          "weight": 0.2,
-          "score": 58.5,
-          "n_hist": 36
+          "value_raw": "1.57%",
+          "score": 58,
+          "weight_raw": "20%",
+          "extra": ""
         },
         {
-          "key": "promo",
           "name": "连板晋级率",
-          "value": 21.62,
-          "unit": "%",
-          "weight": 0.15,
-          "score": 42.4,
-          "n_hist": 36
+          "value_raw": "21.62%",
+          "score": 42,
+          "weight_raw": "15%",
+          "extra": ""
         }
       ],
-      "history": [
-        {
-          "date": "20261022",
-          "score": 17.3
-        },
-        {
-          "date": "20261023",
-          "score": 78.6
-        },
-        {
-          "date": "20261026",
-          "score": 43.5
-        },
-        {
-          "date": "20261027",
-          "score": 36.6
-        },
-        {
-          "date": "20261028",
-          "score": 50.7
-        },
-        {
-          "date": "20261029",
-          "score": 19.2
-        },
-        {
-          "date": "20261030",
-          "score": 29.0
-        },
-        {
-          "date": "20261102",
-          "score": 75.8
-        },
-        {
-          "date": "20261103",
-          "score": 31.4
-        },
-        {
-          "date": "20261104",
-          "score": 55.3
-        },
-        {
-          "date": "20261105",
-          "score": 61.2
-        },
-        {
-          "date": "20261106",
-          "score": 32.9
-        },
-        {
-          "date": "20261109",
-          "score": 62.3
-        },
-        {
-          "date": "20261110",
-          "score": 87.7
-        },
-        {
-          "date": "20261111",
-          "score": 67.4
-        },
-        {
-          "date": "20261112",
-          "score": 29.5
-        },
-        {
-          "date": "20261113",
-          "score": 23.9
-        },
-        {
-          "date": "20261116",
-          "score": 33.9
-        },
-        {
-          "date": "20261117",
-          "score": 23.4
-        },
-        {
-          "date": "20261118",
-          "score": 36.0
-        }
-      ]
+      "history": []
     },
     "breadth": {
-      "score": 16.3,
+      "score": 16,
       "label": "冰点",
       "color": null,
       "components": [
         {
-          "key": "upratio",
-          "name": "上涨家数占比",
-          "value": 23.6,
-          "unit": "%",
-          "extra": "涨1318/跌4133（涨跌比0.32）",
-          "weight": 0.3,
-          "score": 16.9,
-          "n_hist": 18
+          "name": "上涨家数占比涨1318/跌4133（涨跌比0.32）",
+          "value_raw": "23.60%",
+          "score": 17,
+          "weight_raw": "30%",
+          "extra": "涨1318/跌4133（涨跌比0.32）"
         },
         {
-          "key": "amount",
           "name": "两市成交额",
-          "value": 13697.0,
-          "unit": "亿",
-          "weight": 0.25,
-          "score": 0.4,
-          "n_hist": 249
+          "value_raw": "13,697亿",
+          "score": 0,
+          "weight_raw": "25%",
+          "extra": ""
         },
         {
-          "key": "turn",
           "name": "平均换手率(中证全指)",
-          "value": 1.25,
-          "unit": "%",
-          "weight": 0.15,
-          "score": 2.4,
-          "n_hist": 249
+          "value_raw": "1.25%",
+          "score": 2,
+          "weight_raw": "15%",
+          "extra": ""
         },
         {
-          "key": "margin",
-          "name": "融资余额(沪深)",
-          "value": 22710.0,
-          "unit": "亿",
-          "extra": "数据日 2026-11-05",
-          "weight": 0.15,
-          "score": 1.2,
-          "n_hist": 249
+          "name": "融资余额(沪深)数据日 2026-11-05",
+          "value_raw": "22,710亿",
+          "score": 1,
+          "weight_raw": "15%",
+          "extra": "数据日 2026-11-05"
         },
         {
-          "key": "margin_chg",
           "name": "融资余额日变动",
-          "value": 66.2,
-          "unit": "亿",
-          "weight": 0.15,
-          "score": 70.4,
-          "n_hist": 249
+          "value_raw": "66.20亿",
+          "score": 70,
+          "weight_raw": "15%",
+          "extra": ""
         }
       ],
       "history": []
     },
     "valuation": {
-      "score": 44.4,
+      "score": 44,
       "label": "中性",
       "color": null,
       "components": [
         {
-          "key": "erp",
-          "name": "股债利差(沪深300)",
-          "value": 6.29,
-          "unit": "%",
-          "extra": "PE(TTM) 12.69 → 盈利收益率 7.88% − 10年国债 1.589%；近5年分位 40%（月末序列）；股息率 3.04%，股息率−国债 1.45%",
-          "weight": 0.4,
-          "score": 59.7,
-          "n_hist": 76
+          "name": "股债利差(沪深300)PE(TTM) 12.69 → 盈利收益率 7.88% − 10年国债 1.589%；近5年分位 40%（月末序列）；股息率 3.04%，股息率−国债 1.45%",
+          "value_raw": "6.29%",
+          "score": 60,
+          "weight_raw": "40%",
+          "extra": "PE(TTM) 12.69 → 盈利收益率 7.88% − 10年国债 1.589%；近5年分位 40%（月末序列）；股息率 3.04%，股息率−国债 1.45%"
         },
         {
-          "key": "pe",
-          "name": "沪深300 PE(TTM)分位(5年)",
-          "value": 12.69,
-          "unit": "倍",
-          "extra": "近5年分位 81%",
-          "weight": 0.25,
-          "score": 80.5,
-          "n_hist": 76
+          "name": "沪深300 PE(TTM)分位(5年)近5年分位 81%",
+          "value_raw": "12.69倍",
+          "score": 80,
+          "weight_raw": "25%",
+          "extra": "近5年分位 81%"
         },
         {
-          "key": "pos",
-          "name": "沪深300 近3年点位分位",
-          "value": 3983.77,
-          "unit": "点",
-          "extra": "近1年分位 1%（3年区间 3159–5060）",
-          "weight": 0.35,
-          "score": 1.2,
-          "n_hist": 749
+          "name": "沪深300 近3年点位分位近1年分位 1%（3年区间 3159–5060）",
+          "value_raw": "3,983.77点",
+          "score": 1,
+          "weight_raw": "35%",
+          "extra": "近1年分位 1%（3年区间 3159–5060）"
         }
       ],
       "history": []
@@ -700,70 +586,7 @@
       ],
       "n": 492,
       "src": "东方财富板块行情（push2 clist）",
-      "excluded": [
-        "昨日首板",
-        "昨日涨停_含一字",
-        "昨日涨停",
-        "2026三季报扭亏",
-        "百元股",
-        "上证180_",
-        "证金持股",
-        "MSCI中国",
-        "红利破净股",
-        "HS300_",
-        "深证100R",
-        "B股",
-        "上证50_",
-        "2026三季报预增",
-        "AH股",
-        "昨日连板_含一字",
-        "近期新高",
-        "历史新高",
-        "基金重仓",
-        "GDR",
-        "AB股",
-        "中证500",
-        "低价股",
-        "2026一季报预增",
-        "长期破净",
-        "标准普尔",
-        "2026一季报扭亏",
-        "富时罗素",
-        "2026中报预增",
-        "茅指数",
-        "上证380",
-        "破净股",
-        "养老金",
-        "百日新高",
-        "社保重仓",
-        "股权转让",
-        "深股通",
-        "沪股通",
-        "2026中报首亏",
-        "机构重仓",
-        "融资融券",
-        "2026中报扭亏",
-        "转债标的",
-        "创业板综",
-        "2026三季报预减",
-        "QFII新进",
-        "专精特新",
-        "2026中报预减",
-        "ST股",
-        "QFII重仓",
-        "宁组合",
-        "昨日高振幅",
-        "2026一季报预减",
-        "微盘股",
-        "次新股",
-        "昨日连板",
-        "2026三季报首亏",
-        "题材股",
-        "昨日触板",
-        "昨日炸板",
-        "昨日高换手",
-        "昨日打二板以上表现"
-      ]
+      "excluded": []
     }
   },
   "overview": {
@@ -782,43 +605,37 @@
         "name": "上证指数",
         "close": 3587.83,
         "pct": 0.09,
-        "amount_yi": 6502.3,
-        "date": "20261118"
+        "amount_yi": 6502.3
       },
       {
         "name": "深证成指",
         "close": 10659.41,
         "pct": 0.2,
-        "amount_yi": 7194.7,
-        "date": "20261118"
+        "amount_yi": 7194.7
       },
       {
         "name": "创业板指",
         "close": 2311.62,
         "pct": 0.85,
-        "amount_yi": 3368.3,
-        "date": "20261118"
+        "amount_yi": 3368.3
       },
       {
         "name": "科创50",
         "close": 1247.99,
         "pct": 2.19,
-        "amount_yi": 907.5,
-        "date": "20261118"
+        "amount_yi": 907.5
       },
       {
         "name": "沪深300",
         "close": 3983.77,
         "pct": 0.18,
-        "amount_yi": 3899.1,
-        "date": "20261118"
+        "amount_yi": 3899.1
       },
       {
         "name": "北证50",
         "close": 831.86,
         "pct": -1.14,
-        "amount_yi": 104.5,
-        "date": "20261118"
+        "amount_yi": 104.5
       }
     ]
   },
@@ -828,9 +645,9 @@
       "name": "双环科技",
       "pct": 10.02,
       "vol_ratio": 7.36,
-      "vr5": 7.3643283187,
+      "vr5": 7.36,
       "turnover": 14.94,
-      "amount_yi": 4.06595968,
+      "amount_yi": 4.07,
       "types": [
         "涨停(2连板)",
         "放量大涨",
@@ -842,9 +659,9 @@
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "双环科技:股票交易异常波动公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 双环科技:股票交易异常波动公告 （交易所公告） https://data.eastmoney.com/notices/detail/000707/AN202611181831832636.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/000707/AN202611181831832636.html"
         }
       ]
@@ -854,9 +671,9 @@
       "name": "卡莱特",
       "pct": 20.01,
       "vol_ratio": 4.17,
-      "vr5": 4.1722018527,
+      "vr5": 4.17,
       "turnover": 10.15,
-      "amount_yi": 3.94627715,
+      "amount_yi": 3.95,
       "types": [
         "涨停(2连板)",
         "放量大涨",
@@ -867,9 +684,9 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "卡莱特:关于股票交易异常波动公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 卡莱特:关于股票交易异常波动公告 （交易所公告） https://data.eastmoney.com/notices/detail/301391/AN202611181831831693.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/301391/AN202611181831831693.html"
         }
       ]
@@ -879,9 +696,9 @@
       "name": "百克生物",
       "pct": 14.64,
       "vol_ratio": 7.58,
-      "vr5": 7.5828686148,
+      "vr5": 7.58,
       "turnover": 3.21,
-      "amount_yi": 2.18945322,
+      "amount_yi": 2.19,
       "types": [
         "放量大涨"
       ],
@@ -893,9 +710,9 @@
       "name": "恒坤新材",
       "pct": -17.25,
       "vol_ratio": 6.07,
-      "vr5": 6.0747055429,
+      "vr5": 6.07,
       "turnover": 8.1,
-      "amount_yi": 6.23109767,
+      "amount_yi": 6.23,
       "types": [
         "放量大跌",
         "异常高换手"
@@ -905,17 +722,17 @@
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "恒坤新材:关于召开2026年第三次临时股东会的通知",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 恒坤新材:关于召开2026年第三次临时股东会的通知 （交易所公告） https://data.eastmoney.com/notices/detail/688727/AN202611181831829578.ht",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/688727/AN202611181831829578.html"
         },
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "恒坤新材:关于以集中竞价交易方式回购股份的方案",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 恒坤新材:关于以集中竞价交易方式回购股份的方案 （交易所公告） https://data.eastmoney.com/notices/detail/688727/AN202611181831829574.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/688727/AN202611181831829574.html"
         }
       ]
@@ -925,9 +742,9 @@
       "name": "清研环境",
       "pct": 13.36,
       "vol_ratio": 4.09,
-      "vr5": 4.0890610831,
+      "vr5": 4.09,
       "turnover": 24.36,
-      "amount_yi": 4.34760966,
+      "amount_yi": 4.35,
       "types": [
         "放量大涨",
         "异常高换手",
@@ -938,17 +755,17 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "清研环境:关于持股5%以上股东及其一致行动人权益变动触及1%整倍数的公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 清研环境:关于持股5%以上股东及其一致行动人权益变动触及1%整倍数的公告 （交易所公告） https://data.eastmoney.com/notices/detail/301288/AN2026111818",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/301288/AN202611181831831798.html"
         },
         {
           "kind": "公告",
           "date": "2026-11-17",
-          "title": "清研环境:关于股票交易异常波动的公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-17 清研环境:关于股票交易异常波动的公告 （交易所公告） https://data.eastmoney.com/notices/detail/301288/AN202611171831791056.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/301288/AN202611171831791056.html"
         }
       ]
@@ -958,9 +775,9 @@
       "name": "旋极信息",
       "pct": 20.0,
       "vol_ratio": 1.59,
-      "vr5": 1.5887028537,
+      "vr5": 1.59,
       "turnover": 18.51,
-      "amount_yi": 13.25750085,
+      "amount_yi": 13.26,
       "types": [
         "涨停",
         "放量突破60日新高"
@@ -973,9 +790,9 @@
       "name": "创益通",
       "pct": 20.0,
       "vol_ratio": 2.92,
-      "vr5": 2.918809991,
+      "vr5": 2.92,
       "turnover": 7.33,
-      "amount_yi": 1.67016363,
+      "amount_yi": 1.67,
       "types": [
         "涨停",
         "放量大涨"
@@ -988,9 +805,9 @@
       "name": "青云科技",
       "pct": 20.0,
       "vol_ratio": 2.23,
-      "vr5": 2.2275600285,
+      "vr5": 2.23,
       "turnover": 13.45,
-      "amount_yi": 3.05627381,
+      "amount_yi": 3.06,
       "types": [
         "涨停",
         "放量大涨"
@@ -1000,17 +817,17 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "青云科技:2026年第二次临时股东会决议公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 青云科技:2026年第二次临时股东会决议公告 （交易所公告） https://data.eastmoney.com/notices/detail/688316/AN202611171831790052.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/688316/AN202611171831790052.html"
         },
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "青云科技:北京德恒律师事务所关于青云科技集团股份有限公司2026年第二次临时股东会的法律意见",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 青云科技:北京德恒律师事务所关于青云科技集团股份有限公司2026年第二次临时股东会的法律意见 （交易所公告） https://data.eastmoney.com/notices/detail/688316/AN",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/688316/AN202611171831790051.html"
         }
       ]
@@ -1020,9 +837,9 @@
       "name": "星华新材",
       "pct": 16.05,
       "vol_ratio": 3.0,
-      "vr5": 3.0028646352,
+      "vr5": 3.0,
       "turnover": 16.08,
-      "amount_yi": 3.54936391,
+      "amount_yi": 3.55,
       "types": [
         "放量大涨",
         "异常高换手",
@@ -1036,9 +853,9 @@
       "name": "北纬科技",
       "pct": 9.99,
       "vol_ratio": 1.58,
-      "vr5": 1.5771739861,
+      "vr5": 1.58,
       "turnover": 42.02,
-      "amount_yi": 16.76260982,
+      "amount_yi": 16.76,
       "types": [
         "涨停",
         "异常高换手",
@@ -1049,9 +866,9 @@
         {
           "kind": "公告",
           "date": "2026-11-17",
-          "title": "北纬科技:股票交易异常波动公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-17 北纬科技:股票交易异常波动公告 （交易所公告） https://data.eastmoney.com/notices/detail/002148/AN202611161831755170.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002148/AN202611161831755170.html"
         }
       ]
@@ -1061,9 +878,9 @@
       "name": "中贝通信",
       "pct": 10.0,
       "vol_ratio": 4.05,
-      "vr5": 4.0526661312,
+      "vr5": 4.05,
       "turnover": 9.78,
-      "amount_yi": 7.97651527,
+      "amount_yi": 7.98,
       "types": [
         "涨停",
         "放量大涨",
@@ -1074,17 +891,17 @@
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "中贝通信:关于新增回购专用证券账户的公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 中贝通信:关于新增回购专用证券账户的公告 （交易所公告） https://data.eastmoney.com/notices/detail/603220/AN202611181831831281.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/603220/AN202611181831831281.html"
         },
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "中贝通信:关于以集中竞价交易方式回购股份的回购报告书",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 中贝通信:关于以集中竞价交易方式回购股份的回购报告书 （交易所公告） https://data.eastmoney.com/notices/detail/603220/AN202611181831831282.h",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/603220/AN202611181831831282.html"
         }
       ]
@@ -1094,9 +911,9 @@
       "name": "摩恩电气",
       "pct": -3.37,
       "vol_ratio": 7.64,
-      "vr5": 7.6408485488,
+      "vr5": 7.64,
       "turnover": 12.33,
-      "amount_yi": 4.02632517,
+      "amount_yi": 4.03,
       "types": [
         "异常高换手"
       ],
@@ -1105,9 +922,9 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "摩恩电气:关于公司对外担保的进展公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 摩恩电气:关于公司对外担保的进展公告 （交易所公告） https://data.eastmoney.com/notices/detail/002451/AN202611171831789902.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002451/AN202611171831789902.html"
         }
       ]
@@ -1117,9 +934,9 @@
       "name": "宏景科技",
       "pct": 20.0,
       "vol_ratio": 1.68,
-      "vr5": 1.6811514112,
+      "vr5": 1.68,
       "turnover": 13.67,
-      "amount_yi": 20.21234038,
+      "amount_yi": 20.21,
       "types": [
         "涨停"
       ],
@@ -1131,9 +948,9 @@
       "name": "胜科纳米",
       "pct": 20.0,
       "vol_ratio": 1.46,
-      "vr5": 1.4605891153,
+      "vr5": 1.46,
       "turnover": 13.44,
-      "amount_yi": 6.22855465,
+      "amount_yi": 6.23,
       "types": [
         "涨停"
       ],
@@ -1145,9 +962,9 @@
       "name": "西陇科学",
       "pct": -1.01,
       "vol_ratio": 6.39,
-      "vr5": 6.3895552023,
+      "vr5": 6.39,
       "turnover": 36.25,
-      "amount_yi": 14.39647608,
+      "amount_yi": 14.4,
       "types": [
         "异常高换手"
       ],
@@ -1159,9 +976,9 @@
       "name": "长虹美菱",
       "pct": -0.63,
       "vol_ratio": 7.32,
-      "vr5": 7.3217119428,
+      "vr5": 7.32,
       "turnover": 16.31,
-      "amount_yi": 7.24330615,
+      "amount_yi": 7.24,
       "types": [
         "异常高换手"
       ],
@@ -1170,9 +987,9 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "长虹美菱:股票交易异常波动公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 长虹美菱:股票交易异常波动公告 （交易所公告） https://data.eastmoney.com/notices/detail/000521/AN202611171831794774.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/000521/AN202611171831794774.html"
         }
       ]
@@ -1182,9 +999,9 @@
       "name": "泰嘉股份",
       "pct": 10.03,
       "vol_ratio": 2.09,
-      "vr5": 2.0918757254,
+      "vr5": 2.09,
       "turnover": 27.57,
-      "amount_yi": 11.15749025,
+      "amount_yi": 11.16,
       "types": [
         "涨停(2连板)",
         "放量大涨",
@@ -1195,17 +1012,17 @@
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "泰嘉股份:关于开展外汇衍生品交易的公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 泰嘉股份:关于开展外汇衍生品交易的公告 （交易所公告） https://data.eastmoney.com/notices/detail/002843/AN202611181831833563.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002843/AN202611181831833563.html"
         },
         {
           "kind": "公告",
           "date": "2026-11-19",
-          "title": "泰嘉股份:关于董事会换届选举的公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-19 泰嘉股份:关于董事会换届选举的公告 （交易所公告） https://data.eastmoney.com/notices/detail/002843/AN202611181831833565.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002843/AN202611181831833565.html"
         }
       ]
@@ -1215,9 +1032,9 @@
       "name": "嘉环科技",
       "pct": 4.57,
       "vol_ratio": 5.11,
-      "vr5": 5.1076230388,
+      "vr5": 5.11,
       "turnover": 10.2,
-      "amount_yi": 4.63963644,
+      "amount_yi": 4.64,
       "types": [
         "异常高换手",
         "放量突破60日新高"
@@ -1230,9 +1047,9 @@
       "name": "艾布鲁",
       "pct": 14.45,
       "vol_ratio": 3.11,
-      "vr5": 3.1130130947,
+      "vr5": 3.11,
       "turnover": 15.58,
-      "amount_yi": 3.72799211,
+      "amount_yi": 3.73,
       "types": [
         "放量大涨",
         "异常高换手"
@@ -1245,9 +1062,9 @@
       "name": "先进数通",
       "pct": 8.23,
       "vol_ratio": 5.07,
-      "vr5": 5.068985242,
+      "vr5": 5.07,
       "turnover": 6.85,
-      "amount_yi": 2.46438697,
+      "amount_yi": 2.46,
       "types": [
         "放量大涨",
         "异常高换手"
@@ -1260,9 +1077,9 @@
       "name": "小熊电器",
       "pct": 4.06,
       "vol_ratio": 4.73,
-      "vr5": 4.7309692105,
+      "vr5": 4.73,
       "turnover": 14.12,
-      "amount_yi": 8.39926781,
+      "amount_yi": 8.4,
       "types": [
         "异常高换手",
         "放量突破60日新高"
@@ -1272,9 +1089,9 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "小熊电器:股票交易异常波动公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 小熊电器:股票交易异常波动公告 （交易所公告） https://data.eastmoney.com/notices/detail/002959/AN202611171831786430.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002959/AN202611171831786430.html"
         }
       ]
@@ -1284,9 +1101,9 @@
       "name": "捷荣技术",
       "pct": -4.34,
       "vol_ratio": 6.04,
-      "vr5": 6.037043515,
+      "vr5": 6.04,
       "turnover": 13.46,
-      "amount_yi": 3.73404135,
+      "amount_yi": 3.73,
       "types": [
         "异常高换手"
       ],
@@ -1298,9 +1115,9 @@
       "name": "国林科技",
       "pct": -5.22,
       "vol_ratio": 4.32,
-      "vr5": 4.3222478488,
+      "vr5": 4.32,
       "turnover": 33.21,
-      "amount_yi": 6.57065666,
+      "amount_yi": 6.57,
       "types": [
         "放量大跌",
         "异常高换手"
@@ -1313,9 +1130,9 @@
       "name": "平治信息",
       "pct": 13.95,
       "vol_ratio": 3.05,
-      "vr5": 3.0495044791,
+      "vr5": 3.05,
       "turnover": 14.4,
-      "amount_yi": 4.1272278,
+      "amount_yi": 4.13,
       "types": [
         "放量大涨",
         "异常高换手"
@@ -1328,9 +1145,9 @@
       "name": "常山北明",
       "pct": 10.0,
       "vol_ratio": 2.9,
-      "vr5": 2.9025639893,
+      "vr5": 2.9,
       "turnover": 4.79,
-      "amount_yi": 9.19356472,
+      "amount_yi": 9.19,
       "types": [
         "涨停",
         "放量大涨"
@@ -1343,9 +1160,9 @@
       "name": "凯撒文化",
       "pct": -9.89,
       "vol_ratio": 1.39,
-      "vr5": 1.3853216725,
+      "vr5": 1.39,
       "turnover": 34.07,
-      "amount_yi": 13.71354476,
+      "amount_yi": 13.71,
       "types": [
         "跌停",
         "异常高换手"
@@ -1355,9 +1172,9 @@
         {
           "kind": "公告",
           "date": "2026-11-17",
-          "title": "凯撒文化:关于股票异常波动的公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-17 凯撒文化:关于股票异常波动的公告 （交易所公告） https://data.eastmoney.com/notices/detail/002425/AN202611161831757369.html",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002425/AN202611161831757369.html"
         }
       ]
@@ -1367,9 +1184,9 @@
       "name": "顺威股份",
       "pct": -9.98,
       "vol_ratio": 2.79,
-      "vr5": 2.7927381562,
+      "vr5": 2.79,
       "turnover": 4.92,
-      "amount_yi": 1.62655377,
+      "amount_yi": 1.63,
       "types": [
         "跌停",
         "放量大跌"
@@ -1382,9 +1199,9 @@
       "name": "美利云",
       "pct": 9.99,
       "vol_ratio": 2.47,
-      "vr5": 2.469228848,
+      "vr5": 2.47,
       "turnover": 10.52,
-      "amount_yi": 10.23883312,
+      "amount_yi": 10.24,
       "types": [
         "涨停",
         "放量大涨"
@@ -1397,9 +1214,9 @@
       "name": "九阳股份",
       "pct": -9.99,
       "vol_ratio": 1.83,
-      "vr5": 1.826762963,
+      "vr5": 1.83,
       "turnover": 23.14,
-      "amount_yi": 56.91721815,
+      "amount_yi": 56.92,
       "types": [
         "跌停",
         "异常高换手"
@@ -1409,9 +1226,9 @@
         {
           "kind": "公告",
           "date": "2026-11-18",
-          "title": "九阳股份:九阳股份股票交易异常波动暨风险提示公告",
-          "summary": "",
-          "src": null,
+          "title": "公告 2026-11-18 九阳股份:九阳股份股票交易异常波动暨风险提示公告 （交易所公告） https://data.eastmoney.com/notices/detail/002242/AN202611171831789485.htm",
+          "summary": null,
+          "src": "交易所公告",
           "url": "https://data.eastmoney.com/notices/detail/002242/AN202611171831789485.html"
         }
       ]
@@ -1421,9 +1238,9 @@
       "name": "果麦文化",
       "pct": -17.76,
       "vol_ratio": 0.93,
-      "vr5": 0.9275993403,
+      "vr5": 0.93,
       "turnover": 39.19,
-      "amount_yi": 12.53665926,
+      "amount_yi": 12.54,
       "types": [
         "异常高换手"
       ],
@@ -1432,6 +1249,11 @@
     }
   ],
   "notes": [
-    "融资余额最新日期为 2026-11-05（2026-11-18 数据尚未发布）"
+    "行情日期核验：腾讯行情快照中 {'20261118': 5580} 只股票时间戳为 20261118（上一交易日收盘）；停牌/无成交股票已剔除。",
+    "股票池来源：exchange lists (akshare stock_info_a_code_name)；行情快照：腾讯 qt.gtimg.cn；日K线：腾讯日K优先（前复权；无真实换手率时以成交量比值近似），失败时回退东方财富 push2his（本次东财回退 0 只；腾讯主源 658 只）。",
+    "涨跌停池：东方财富涨停池/跌停池（AKShare stock_zt_pool_em / stock_zt_pool_dtgc_em）；新闻：东方财富个股新闻（stock_news_em）；公告：东方财富公告接口（np-anotice-stock）。",
+    "已剔除 ST/*ST/退市整理股；上市不足20个交易日的次新股因换手/量比不具可比性，未纳入排名：001381 皇冠新材、301718 通则康威、688827 钶锐锶、920005 鼎佳精密、920006 晟楠科技、920009 丹娜生物、920017 星昊医药、920021 流金科技、920029 开发科技、920045 蘅东光、920062 科润智控、920075 柏星龙、920081 欧伦电气、920085 森峰激光、920087 秋乐种业、920092 汉鑫科技、920108 宏海科技、920122 中纺标、920152 昆工科技、920157 宇特光电、920193 吉和昌、920196 南方乳业、920201 百瑞吉、920202 安达股份、920207 众诚科技、920230 欧康医药、920266 生物谷、920285 远大健科、920289 华汇智能、920296 文峰光电、920298 腾信精密、920309 菊乐股份、920374 云里物里、920427 华维设计、920489 佳先股份、920493 并行科技、920592 华信永道、920627 力王股份、920651 天罡股份、920656 海昇药业、920748 路桥信息、920768 拾比佰、920770 艾能聚、920779 武汉蓝电、920832 齐鲁华信、920896 旺成科技、920924 广脉科技、920926 鸿智科技、920961 创远信科、920970 大禹生物、920982 锦波生物、920992 中科美菱。",
+    "市场情绪/板块（如有）：东财涨停/跌停/炸板/昨日涨停池（AKShare stock_zt_pool_*_em）；两市成交额=上证综指+深证成指成交额、平均换手率=中证全指换手率（东财指数日K）；融资余额：上交所/深交所（AKShare macro_china_market_margin_sh/sz）；10年国债：AKShare bond_zh_us_rate；沪深300 PE(TTM)：乐咕乐股（stock_index_pe_lg），股息率：中证指数公司；沪深300日线：腾讯；板块：东方财富板块行情/日K，回退同花顺/新浪。",
+    "新闻摘要为原文摘录（截取前约90字），非投资建议。"
   ]
 }
