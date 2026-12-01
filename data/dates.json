@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-01",
+    "data_date": "2026-11-30",
+    "short_score": 89.6,
+    "short_label": "高潮",
+    "breadth_score": 67.1,
+    "breadth_label": "偏强",
+    "valuation_score": 73.1,
+    "valuation_label": "偏强",
+    "n_anomalies": 417
+  },
+  {
     "date": "2026-11-30",
     "data_date": "2026-11-27",
     "short_score": 94.1,
