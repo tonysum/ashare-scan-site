@@ -1,0 +1,1837 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "data_date": "2026-12-07",
+    "generated_at": "2026-12-08 08:25",
+    "title": "A股盘前量价异动扫描 2026-12-08（基于2026-12-07行情）"
+  },
+  "sentiment": {
+    "short": {
+      "score": 46.9,
+      "label": "中性",
+      "color": null,
+      "components": [
+        {
+          "key": "zt",
+          "name": "涨停家数",
+          "value": 51.0,
+          "unit": "家",
+          "weight": 0.2,
+          "score": 44.9,
+          "n_hist": 49
+        },
+        {
+          "key": "dt",
+          "name": "跌停家数",
+          "value": 42.0,
+          "unit": "家",
+          "weight": 0.15,
+          "score": 17.6,
+          "n_hist": 49
+        },
+        {
+          "key": "zbl",
+          "name": "炸板率",
+          "value": 31.08,
+          "unit": "%",
+          "weight": 0.15,
+          "score": 49.3,
+          "n_hist": 49
+        },
+        {
+          "key": "height",
+          "name": "最高连板",
+          "value": 4.0,
+          "unit": "板",
+          "weight": 0.15,
+          "score": 38.9,
+          "n_hist": 49
+        },
+        {
+          "key": "premium",
+          "name": "昨日涨停溢价",
+          "value": 1.656,
+          "unit": "%",
+          "weight": 0.2,
+          "score": 58.0,
+          "n_hist": 49
+        },
+        {
+          "key": "promo",
+          "name": "连板晋级率",
+          "value": 27.03,
+          "unit": "%",
+          "weight": 0.15,
+          "score": 69.9,
+          "n_hist": 49
+        }
+      ],
+      "history": [
+        {
+          "date": "20261110",
+          "score": 87.7
+        },
+        {
+          "date": "20261111",
+          "score": 67.4
+        },
+        {
+          "date": "20261112",
+          "score": 29.5
+        },
+        {
+          "date": "20261113",
+          "score": 23.9
+        },
+        {
+          "date": "20261116",
+          "score": 33.9
+        },
+        {
+          "date": "20261117",
+          "score": 23.4
+        },
+        {
+          "date": "20261118",
+          "score": 36.0
+        },
+        {
+          "date": "20261119",
+          "score": 10.1
+        },
+        {
+          "date": "20261120",
+          "score": 21.3
+        },
+        {
+          "date": "20261123",
+          "score": 91.3
+        },
+        {
+          "date": "20261124",
+          "score": 54.5
+        },
+        {
+          "date": "20261125",
+          "score": 37.7
+        },
+        {
+          "date": "20261126",
+          "score": 68.3
+        },
+        {
+          "date": "20261127",
+          "score": 94.1
+        },
+        {
+          "date": "20261130",
+          "score": 89.6
+        },
+        {
+          "date": "20261201",
+          "score": 42.3
+        },
+        {
+          "date": "20261202",
+          "score": 67.4
+        },
+        {
+          "date": "20261203",
+          "score": 57.8
+        },
+        {
+          "date": "20261204",
+          "score": 11.2
+        },
+        {
+          "date": "20261207",
+          "score": 46.9
+        }
+      ]
+    },
+    "breadth": {
+      "score": 24.2,
+      "label": "偏弱",
+      "color": null,
+      "components": [
+        {
+          "key": "upratio",
+          "name": "上涨家数占比",
+          "value": 27.9,
+          "unit": "%",
+          "extra": "涨1556/跌3887（涨跌比0.40）",
+          "weight": 0.3,
+          "score": 30.6,
+          "n_hist": 31
+        },
+        {
+          "key": "amount",
+          "name": "两市成交额",
+          "value": 15743.0,
+          "unit": "亿",
+          "weight": 0.25,
+          "score": 9.2,
+          "n_hist": 249
+        },
+        {
+          "key": "turn",
+          "name": "平均换手率(中证全指)",
+          "value": 1.39,
+          "unit": "%",
+          "weight": 0.15,
+          "score": 13.2,
+          "n_hist": 249
+        },
+        {
+          "key": "margin",
+          "name": "融资余额(沪深)",
+          "value": 22710.0,
+          "unit": "亿",
+          "extra": "数据日 2026-11-05",
+          "weight": 0.15,
+          "score": 1.2,
+          "n_hist": 249
+        },
+        {
+          "key": "margin_chg",
+          "name": "融资余额日变动",
+          "value": 66.2,
+          "unit": "亿",
+          "weight": 0.15,
+          "score": 70.4,
+          "n_hist": 249
+        }
+      ],
+      "history": []
+    },
+    "valuation": {
+      "score": 38.8,
+      "label": "偏弱",
+      "color": null,
+      "components": [
+        {
+          "key": "erp",
+          "name": "股债利差(沪深300)",
+          "value": 6.33,
+          "unit": "%",
+          "extra": "PE(TTM) 12.69 → 盈利收益率 7.88% − 10年国债 1.548%；近5年分位 54%（月末序列）；股息率 3.00%，股息率−国债 1.45%",
+          "weight": 0.4,
+          "score": 46.1,
+          "n_hist": 88
+        },
+        {
+          "key": "pe",
+          "name": "沪深300 PE(TTM)分位(5年)",
+          "value": 12.69,
+          "unit": "倍",
+          "extra": "近5年分位 75%",
+          "weight": 0.25,
+          "score": 75.3,
+          "n_hist": 88
+        },
+        {
+          "key": "pos",
+          "name": "沪深300 近3年点位分位",
+          "value": 3994.11,
+          "unit": "点",
+          "extra": "近1年分位 4%（3年区间 3159–5060）",
+          "weight": 0.35,
+          "score": 4.4,
+          "n_hist": 749
+        }
+      ],
+      "history": []
+    }
+  },
+  "sectors": {
+    "industry": {
+      "leaders": [
+        {
+          "name": "非白酒",
+          "pct": 5.23,
+          "amount_yi": 45.0,
+          "turnover": 2.45,
+          "up": 10,
+          "down": null,
+          "n": 16,
+          "leader": "古越龙山",
+          "leader_pct": 10.06
+        },
+        {
+          "name": "饮料乳品",
+          "pct": 4.3,
+          "amount_yi": 94.7,
+          "turnover": 2.69,
+          "up": 19,
+          "down": null,
+          "n": 26,
+          "leader": "贝因美",
+          "leader_pct": 7.75
+        },
+        {
+          "name": "黑色家电",
+          "pct": 3.89,
+          "amount_yi": 106.0,
+          "turnover": 8.12,
+          "up": 5,
+          "down": null,
+          "n": 9,
+          "leader": "极米科技",
+          "leader_pct": 7.68
+        },
+        {
+          "name": "酒店餐饮",
+          "pct": 3.81,
+          "amount_yi": 13.5,
+          "turnover": 2.45,
+          "up": 9,
+          "down": null,
+          "n": 9,
+          "leader": "西安饮食",
+          "leader_pct": 10.05
+        },
+        {
+          "name": "装修建材",
+          "pct": 3.57,
+          "amount_yi": 49.4,
+          "turnover": 2.26,
+          "up": 15,
+          "down": null,
+          "n": 35,
+          "leader": "伟星新材",
+          "leader_pct": 10.05
+        },
+        {
+          "name": "小家电",
+          "pct": 3.5,
+          "amount_yi": 82.5,
+          "turnover": 2.81,
+          "up": 13,
+          "down": null,
+          "n": 20,
+          "leader": "飞科电器",
+          "leader_pct": 5.97
+        },
+        {
+          "name": "房地产服务",
+          "pct": 2.98,
+          "amount_yi": 23.7,
+          "turnover": 5.25,
+          "up": 8,
+          "down": null,
+          "n": 12,
+          "leader": "*ST皇庭",
+          "leader_pct": 5.95
+        },
+        {
+          "name": "贵金属",
+          "pct": 2.61,
+          "amount_yi": 105.3,
+          "turnover": 2.64,
+          "up": 10,
+          "down": null,
+          "n": 11,
+          "leader": "晓程科技",
+          "leader_pct": 3.9
+        },
+        {
+          "name": "化妆品",
+          "pct": 2.52,
+          "amount_yi": 14.8,
+          "turnover": 1.98,
+          "up": 10,
+          "down": null,
+          "n": 13,
+          "leader": "嘉亨家化",
+          "leader_pct": 10.36
+        },
+        {
+          "name": "白酒Ⅱ",
+          "pct": 2.36,
+          "amount_yi": 234.9,
+          "turnover": 2.6,
+          "up": 19,
+          "down": null,
+          "n": 19,
+          "leader": "金徽酒",
+          "leader_pct": 10.0
+        }
+      ],
+      "laggards": [
+        {
+          "name": "元件",
+          "pct": -6.37,
+          "amount_yi": 777.8,
+          "turnover": 5.16,
+          "up": 2,
+          "down": null,
+          "n": 61,
+          "leader": "ST惠伦",
+          "leader_pct": 2.31
+        },
+        {
+          "name": "航天装备Ⅱ",
+          "pct": -5.25,
+          "amount_yi": 34.8,
+          "turnover": 1.64,
+          "up": 0,
+          "down": null,
+          "n": 9,
+          "leader": "中国卫通",
+          "leader_pct": -3.41
+        },
+        {
+          "name": "通信设备",
+          "pct": -5.23,
+          "amount_yi": 1130.4,
+          "turnover": 4.52,
+          "up": 12,
+          "down": null,
+          "n": 86,
+          "leader": "共进股份",
+          "leader_pct": 9.99
+        },
+        {
+          "name": "电子化学品Ⅱ",
+          "pct": -4.48,
+          "amount_yi": 199.3,
+          "turnover": 4.17,
+          "up": 0,
+          "down": null,
+          "n": 36,
+          "leader": "濮阳惠成",
+          "leader_pct": -1.42
+        },
+        {
+          "name": "地面兵装Ⅱ",
+          "pct": -4.47,
+          "amount_yi": 24.6,
+          "turnover": 1.96,
+          "up": 0,
+          "down": null,
+          "n": 12,
+          "leader": "天秦装备",
+          "leader_pct": -2.42
+        },
+        {
+          "name": "航空装备Ⅱ",
+          "pct": -4.46,
+          "amount_yi": 117.0,
+          "turnover": 1.59,
+          "up": 1,
+          "down": null,
+          "n": 46,
+          "leader": "立航科技",
+          "leader_pct": 0.1
+        },
+        {
+          "name": "军工电子Ⅱ",
+          "pct": -4.24,
+          "amount_yi": 188.4,
+          "turnover": 2.45,
+          "up": 3,
+          "down": null,
+          "n": 60,
+          "leader": "兴图新科",
+          "leader_pct": 13.08
+        },
+        {
+          "name": "自动化设备",
+          "pct": -3.69,
+          "amount_yi": 304.5,
+          "turnover": 2.4,
+          "up": 1,
+          "down": null,
+          "n": 82,
+          "leader": "健麾信息",
+          "leader_pct": 1.02
+        },
+        {
+          "name": "通用设备",
+          "pct": -3.63,
+          "amount_yi": 511.1,
+          "turnover": 3.75,
+          "up": 19,
+          "down": null,
+          "n": 221,
+          "leader": "昆船智能",
+          "leader_pct": 20.02
+        },
+        {
+          "name": "非金属材料Ⅱ",
+          "pct": -3.43,
+          "amount_yi": 16.8,
+          "turnover": 1.65,
+          "up": 1,
+          "down": null,
+          "n": 8,
+          "leader": "索通发展",
+          "leader_pct": 0.8
+        }
+      ],
+      "n": 124,
+      "src": "腾讯证券板块排行（proxy.finance.qq.com）",
+      "excluded": []
+    },
+    "concept": {
+      "leaders": [
+        {
+          "name": "黄酒概念",
+          "pct": 6.02,
+          "amount_yi": 12.1,
+          "turnover": 4.9,
+          "up": 4,
+          "down": null,
+          "n": 4,
+          "leader": "古越龙山",
+          "leader_pct": 10.06
+        },
+        {
+          "name": "后量子密码",
+          "pct": 3.66,
+          "amount_yi": 71.1,
+          "turnover": 17.05,
+          "up": 4,
+          "down": null,
+          "n": 5,
+          "leader": "格尔软件",
+          "leader_pct": 10.02
+        },
+        {
+          "name": "醋酸",
+          "pct": 3.11,
+          "amount_yi": 7.9,
+          "turnover": 0.99,
+          "up": 3,
+          "down": null,
+          "n": 3,
+          "leader": "华鲁恒升",
+          "leader_pct": 4.0
+        },
+        {
+          "name": "中概股回归",
+          "pct": 2.63,
+          "amount_yi": 45.5,
+          "turnover": 1.51,
+          "up": 6,
+          "down": null,
+          "n": 7,
+          "leader": "爱尔眼科",
+          "leader_pct": 6.6
+        },
+        {
+          "name": "消费精选",
+          "pct": 2.49,
+          "amount_yi": 222.5,
+          "turnover": 1.45,
+          "up": 32,
+          "down": null,
+          "n": 39,
+          "leader": "丸美生物",
+          "leader_pct": 9.99
+        },
+        {
+          "name": "驱蚊概念股",
+          "pct": 2.41,
+          "amount_yi": 21.8,
+          "turnover": 4.17,
+          "up": 13,
+          "down": null,
+          "n": 17,
+          "leader": "嘉亨家化",
+          "leader_pct": 10.36
+        },
+        {
+          "name": "白酒概念",
+          "pct": 2.36,
+          "amount_yi": 281.5,
+          "turnover": 2.57,
+          "up": 38,
+          "down": null,
+          "n": 47,
+          "leader": "古越龙山",
+          "leader_pct": 10.06
+        },
+        {
+          "name": "O2O概念",
+          "pct": 2.14,
+          "amount_yi": 40.6,
+          "turnover": 2.71,
+          "up": 16,
+          "down": null,
+          "n": 22,
+          "leader": "家家悦",
+          "leader_pct": 10.05
+        },
+        {
+          "name": "超级品牌",
+          "pct": 2.08,
+          "amount_yi": 461.1,
+          "turnover": 1.57,
+          "up": 40,
+          "down": null,
+          "n": 48,
+          "leader": "古越龙山",
+          "leader_pct": 10.06
+        },
+        {
+          "name": "高股息100",
+          "pct": 2.02,
+          "amount_yi": 230.2,
+          "turnover": 0.93,
+          "up": 73,
+          "down": null,
+          "n": 95,
+          "leader": "惠而浦",
+          "leader_pct": 9.99
+        }
+      ],
+      "laggards": [
+        {
+          "name": "中国特化集团概念",
+          "pct": -10.03,
+          "amount_yi": 20.8,
+          "turnover": 7.16,
+          "up": 0,
+          "down": null,
+          "n": 2,
+          "leader": "北化股份",
+          "leader_pct": -10.0
+        },
+        {
+          "name": "矢量网络分析仪VNA",
+          "pct": -6.71,
+          "amount_yi": 12.4,
+          "turnover": 3.7,
+          "up": 0,
+          "down": null,
+          "n": 6,
+          "leader": "东方中科",
+          "leader_pct": -0.91
+        },
+        {
+          "name": "光刻机",
+          "pct": -6.6,
+          "amount_yi": 393.9,
+          "turnover": 4.9,
+          "up": 1,
+          "down": null,
+          "n": 57,
+          "leader": "赛微电子",
+          "leader_pct": 1.52
+        },
+        {
+          "name": "无人战机",
+          "pct": -6.14,
+          "amount_yi": 30.1,
+          "turnover": 2.06,
+          "up": 0,
+          "down": null,
+          "n": 6,
+          "leader": "宗申动力",
+          "leader_pct": -2.45
+        },
+        {
+          "name": "印巴冲突概念",
+          "pct": -5.54,
+          "amount_yi": 49.9,
+          "turnover": 1.84,
+          "up": 1,
+          "down": null,
+          "n": 11,
+          "leader": "新光光电",
+          "leader_pct": 1.13
+        },
+        {
+          "name": "覆铜板",
+          "pct": -5.34,
+          "amount_yi": 147.2,
+          "turnover": 5.22,
+          "up": 0,
+          "down": null,
+          "n": 6,
+          "leader": "南亚新材",
+          "leader_pct": -3.66
+        },
+        {
+          "name": "谷歌概念",
+          "pct": -5.25,
+          "amount_yi": 772.0,
+          "turnover": 2.05,
+          "up": 0,
+          "down": null,
+          "n": 18,
+          "leader": "省广集团",
+          "leader_pct": -1.99
+        },
+        {
+          "name": "光刻胶",
+          "pct": -5.14,
+          "amount_yi": 391.8,
+          "turnover": 3.92,
+          "up": 2,
+          "down": null,
+          "n": 85,
+          "leader": "华软科技",
+          "leader_pct": 4.14
+        },
+        {
+          "name": "激光",
+          "pct": -5.03,
+          "amount_yi": 165.1,
+          "turnover": 4.02,
+          "up": 0,
+          "down": null,
+          "n": 21,
+          "leader": "ST联光",
+          "leader_pct": -0.27
+        },
+        {
+          "name": "光芯片",
+          "pct": -4.95,
+          "amount_yi": 748.1,
+          "turnover": 3.96,
+          "up": 1,
+          "down": null,
+          "n": 16,
+          "leader": "赛微电子",
+          "leader_pct": 1.52
+        }
+      ],
+      "n": 779,
+      "src": "腾讯证券板块排行（proxy.finance.qq.com）",
+      "excluded": [
+        "昨日首板",
+        "昨日连板",
+        "昨日涨停",
+        "红利破净",
+        "茅指数",
+        "GDR",
+        "证金持股",
+        "MSCI概念",
+        "社保重仓",
+        "标普道琼斯中国",
+        "破净股",
+        "26三季报业绩反转",
+        "养老金持股",
+        "纳入富时罗素",
+        "AB股",
+        "上证50",
+        "AH股",
+        "低价股",
+        "沪股通",
+        "深股通",
+        "融资融券",
+        "QFII重仓",
+        "股权转让",
+        "高送转",
+        "微盘股概念",
+        "26三季报预减",
+        "26三季报预增",
+        "新股与次新股",
+        "专精特新",
+        "昨日触板",
+        "昨日高振幅",
+        "昨日高换手"
+      ]
+    }
+  },
+  "overview": {
+    "n": 5578,
+    "n_up": 1556,
+    "n_down": 3887,
+    "n_flat": 135,
+    "limit_up": 53,
+    "limit_down": 49,
+    "zt_pool": 51,
+    "dt_pool": 42,
+    "amount": 15851.2,
+    "n_anomalies": 207,
+    "indices": [
+      {
+        "name": "上证指数",
+        "close": 3600.62,
+        "pct": -0.5,
+        "amount_yi": 7332.2,
+        "date": "20261207"
+      },
+      {
+        "name": "深证成指",
+        "close": 10599.24,
+        "pct": -0.95,
+        "amount_yi": 8411.0,
+        "date": "20261207"
+      },
+      {
+        "name": "创业板指",
+        "close": 2301.07,
+        "pct": -2.25,
+        "amount_yi": 3820.0,
+        "date": "20261207"
+      },
+      {
+        "name": "科创50",
+        "close": 1328.37,
+        "pct": -2.4,
+        "amount_yi": 1021.1,
+        "date": "20261207"
+      },
+      {
+        "name": "沪深300",
+        "close": 3994.11,
+        "pct": -0.29,
+        "amount_yi": 4270.0,
+        "date": "20261207"
+      },
+      {
+        "name": "北证50",
+        "close": 795.82,
+        "pct": -4.02,
+        "amount_yi": 109.2,
+        "date": "20261207"
+      }
+    ]
+  },
+  "anomalies": [
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "pct": 9.99,
+      "vol_ratio": 5.73,
+      "vr5": 5.7262690067,
+      "turnover": 19.27,
+      "amount_yi": 29.88599068,
+      "types": [
+        "涨停(3连板)",
+        "放量大涨",
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 102.5,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "电科网安:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002268/AN202612041832390718.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "电科网安002268龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，电科网安因成为日涨幅偏离值达到7%的前5只证券上榜。电科网安当日收报18.6元，涨跌幅9.99%，偏离值11.04%，换手率19.…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948916858.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "电科网安:中电科网络安全科技股份有限公司2026年第四次临时股东会决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002268/AN202612041832389340.html"
+        }
+      ]
+    },
+    {
+      "code": "001255",
+      "name": "博菲电气",
+      "pct": 10.0,
+      "vol_ratio": 5.8,
+      "vr5": 5.8021934475,
+      "turnover": 14.03,
+      "amount_yi": 3.002091,
+      "types": [
+        "涨停(3连板)",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 90.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "博菲电气:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/001255/AN202612041832384971.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-04 16:26",
+          "title": "博菲电气001255龙虎榜数据12-04)",
+          "summary": "交易所2026年12月4日公布的交易公开信息显示，博菲电气因成为连续三个交易日内，涨幅偏离值累计达到20%的证券上榜。博菲电气当日收报25.51元，涨跌幅10.00%，换手率3.9…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612043947693635.html"
+        }
+      ]
+    },
+    {
+      "code": "600235",
+      "name": "民丰特纸",
+      "pct": 10.1,
+      "vol_ratio": 5.43,
+      "vr5": 5.4301486646,
+      "turnover": 9.7,
+      "amount_yi": 1.90536575,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 85.5,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 17:34",
+          "title": "民丰特纸涨停，龙虎榜上机构买入1977.47万元，卖出1358.37万元",
+          "summary": "民丰特纸600235今日涨停，全天换手率9.70%，成交额1.91亿元，振幅10.96%。龙虎榜数据显示，机构净买入619.10万元，营业部席位合计净买入2142.20万元。",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612073948984177.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:57",
+          "title": "民丰特纸600235龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，民丰特纸因成为有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券上榜。民丰特纸当日收报5.67元，涨跌幅10.10%，偏离…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948940564.html"
+        }
+      ]
+    },
+    {
+      "code": "600059",
+      "name": "古越龙山",
+      "pct": 10.06,
+      "vol_ratio": 5.04,
+      "vr5": 5.0412661783,
+      "turnover": 8.97,
+      "amount_yi": 6.8509966,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 82.0,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 17:34",
+          "title": "古越龙山涨停，机构净卖出1926.56万元，沪股通净卖出2776.79万元",
+          "summary": "古越龙山600059今日涨停，全天换手率8.97%，成交额6.85亿元，振幅11.05%。龙虎榜数据显示，机构净卖出1926.56万元，沪股通净卖出2776.79万元，营业部席位合…",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612073948984366.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:57",
+          "title": "古越龙山600059龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，古越龙山因成为有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券上榜。古越龙山当日收报8.64元，涨跌幅10.06%，偏离…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948943892.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 21:36",
+          "title": "酒业周期拐点来了？20余家白酒、黄酒企业股价集体爆发",
+          "summary": "黄酒板块也同步异动，古越龙山（600059.SH）、会稽山（601579.SH）双双涨停。",
+          "src": "时代周报",
+          "url": "http://finance.eastmoney.com/a/202612073949208620.html"
+        }
+      ]
+    },
+    {
+      "code": "300050",
+      "name": "世纪鼎利",
+      "pct": 19.96,
+      "vol_ratio": 2.66,
+      "vr5": 2.6563171044,
+      "turnover": 10.06,
+      "amount_yi": 3.05865941,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 80.2,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "世纪鼎利300050龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，世纪鼎利因成为日涨幅达到15%的前5只证券上榜。世纪鼎利当日收报5.83元，涨跌幅19.96%，偏离值20.00%，换手率10.0…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948916498.html"
+        }
+      ]
+    },
+    {
+      "code": "688081",
+      "name": "兴图新科",
+      "pct": 13.08,
+      "vol_ratio": 4.41,
+      "vr5": 4.414876169,
+      "turnover": 11.82,
+      "amount_yi": 3.07869707,
+      "types": [
+        "放量大涨",
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 80.2,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "兴图新科:关于股票交易异常波动暨风险提示公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/688081/AN202612041832387729.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 21:04",
+          "title": "兴图新科龙虎榜：营业部净卖出3980.23万元",
+          "summary": "12月7日兴图新科（688081）收盘价28.52元，收盘上涨13.08%，全天换手率11.82%，振幅36.07%，成交额3.08亿元。科创板交易公开信息显示，当日该股因日价格振…",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612073949173747.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "兴图新科:2026年第三次临时股东会决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/688081/AN202612041832387728.html"
+        }
+      ]
+    },
+    {
+      "code": "301061",
+      "name": "匠心家居",
+      "pct": 19.06,
+      "vol_ratio": 3.47,
+      "vr5": 3.4747891546,
+      "turnover": 4.43,
+      "amount_yi": 4.18552299,
+      "types": [
+        "放量大涨",
+        "放量突破60日新高"
+      ],
+      "strength": 78.7,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "匠心家居:关于公司股价异动的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/301061/AN202612071832454736.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "匠心家居301061龙虎榜数据12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，匠心家居因成为日涨幅达到15%的前5只证券、连续三个交易日内，涨幅偏离值累计达到30%的证券上榜。匠心家居当日收报51.6元，涨跌…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948917239.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 14:49",
+          "title": "匠心家居涨近20%！家居家电ETF永赢盘中涨2%，政治局会议部署稳地产",
+          "summary": "成分股匠心家居（301061）、麒盛科技（603610）、顾家家居（603816）领涨。 消息面上，12月7日，中共中央政治局召开会议，提出推动房地产发展新模式基础制度平稳落地、努…",
+          "src": "东方财富证券",
+          "url": "http://finance.eastmoney.com/a/202612073948849470.html"
+        }
+      ]
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "pct": 10.0,
+      "vol_ratio": 3.1,
+      "vr5": 3.102200391,
+      "turnover": 6.9,
+      "amount_yi": 6.27204778,
+      "types": [
+        "涨停(2连板)",
+        "放量大涨",
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 76.6,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "金徽酒:金徽酒股份有限公司股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603919/AN202612071832451547.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 19:12",
+          "title": "金徽酒连续3日收盘涨幅偏离值累计超20%",
+          "summary": "金徽酒（603919）发布公告，公司股票于2026年12月3日、12月4日、12月7日连续3个交易日内日收盘价格涨幅偏离值累计超过20%。 2026年前三季度，金徽酒实现收入23.…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612073949067463.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:57",
+          "title": "金徽酒603919龙虎榜数据12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，金徽酒因成为非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券上榜。金徽酒当日收报18.92元，涨跌幅10.00%，换…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948941633.html"
+        }
+      ]
+    },
+    {
+      "code": "600983",
+      "name": "惠而浦",
+      "pct": 9.99,
+      "vol_ratio": 3.08,
+      "vr5": 3.0846986555,
+      "turnover": 1.82,
+      "amount_yi": 1.25160422,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "放量突破60日新高"
+      ],
+      "strength": 71.4,
+      "news": []
+    },
+    {
+      "code": "603112",
+      "name": "华翔股份",
+      "pct": 10.03,
+      "vol_ratio": 3.54,
+      "vr5": 3.5417814584,
+      "turnover": 6.44,
+      "amount_yi": 5.91888296,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 69.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "华翔股份:关于”翔26转债“开始转股的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603112/AN202612071832452240.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-05 05:04",
+          "title": "小额并购切入算力赛道 华翔股份转型期利润回落",
+          "summary": "近日，山西华翔集团股份有限公司（以下简称“华翔股份”，603112.SH）通过全资子公司完成对深圳市浩洋汇丰技术有限公司（以下简称“浩洋汇丰”）的战略收购，正式切入数据中心液冷核心…",
+          "src": "中国经营网",
+          "url": "http://finance.eastmoney.com/a/202612053948159518.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "华翔股份:关于董事会换届选举的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603112/AN202612041832385319.html"
+        }
+      ]
+    },
+    {
+      "code": "920016",
+      "name": "中草香料",
+      "pct": 11.28,
+      "vol_ratio": 4.31,
+      "vr5": 4.3123786997,
+      "turnover": 16.61,
+      "amount_yi": 0.71664526,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 66.7,
+      "news": []
+    },
+    {
+      "code": "300946",
+      "name": "恒而达",
+      "pct": 20.01,
+      "vol_ratio": 1.37,
+      "vr5": 1.3707086552,
+      "turnover": 9.11,
+      "amount_yi": 2.50867742,
+      "types": [
+        "涨停"
+      ],
+      "strength": 66.6,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "恒而达300946龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，恒而达因成为日涨幅达到15%的前5只证券上榜。恒而达当日收报38.87元，涨跌幅20.01%，偏离值20.00%，换手率9.11%…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948917784.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 13:00",
+          "title": "突然拉升！300946，20%涨停！",
+          "summary": "受上述消息影响，12月7日，相关环节概念股大涨，截至上午收盘，恒而达30094620%涨停，报38.87元/股；夏厦精密(001306)涨停，北特科技涨超6%。而工业母机、人形机器…",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612073948809828.html"
+        }
+      ]
+    },
+    {
+      "code": "301311",
+      "name": "昆船智能",
+      "pct": 20.02,
+      "vol_ratio": 1.21,
+      "vr5": 1.2125218243,
+      "turnover": 9.25,
+      "amount_yi": 4.34914668,
+      "types": [
+        "涨停"
+      ],
+      "strength": 65.4,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-07",
+          "title": "昆船智能:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/301311/AN202612071832453486.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "昆船智能301311龙虎榜数据12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，昆船智能因成为日涨幅达到15%的前5只证券、连续三个交易日内，涨幅偏离值累计达到30%的证券上榜。昆船智能当日收报20.2元，涨跌…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948916758.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-07",
+          "title": "昆船智能:关于控股股东股权结构变更的提示性公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/301311/AN202612071832453484.html"
+        }
+      ]
+    },
+    {
+      "code": "688059",
+      "name": "华锐精密",
+      "pct": -20.0,
+      "vol_ratio": 1.26,
+      "vr5": 1.2617223042,
+      "turnover": 6.91,
+      "amount_yi": 6.80157307,
+      "types": [
+        "跌停"
+      ],
+      "strength": 64.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "华锐精密:董事会关于本次交易采取的保密措施及保密制度的说明",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/688059/AN202612041832390700.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:57",
+          "title": "华锐精密688059龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，华锐精密因成为有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券上榜。华锐精密当日收报72.44元，涨跌幅-20.00%，偏离…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948940312.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "华锐精密:董事会关于本次交易符合《上市公司重大资产重组管理办法》第十一条、第四十三条和第四十四条规定的说明",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/688059/AN202612041832390688.html"
+        }
+      ]
+    },
+    {
+      "code": "002173",
+      "name": "创新医疗",
+      "pct": 10.01,
+      "vol_ratio": 2.26,
+      "vr5": 2.2584783504,
+      "turnover": 20.8,
+      "amount_yi": 14.89664369,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 64.4,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:53",
+          "title": "医药生物行业资金流入榜：创新医疗等5股净流入资金超亿元",
+          "summary": "（数据宝） 医药生物行业资金流入榜 代码 简称 今日涨跌幅（%） 今日换手率（%） 主力资金流量（万元） 002173 创新医疗 10.01 20.80 40863.31 3007…",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612073948946419.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "创新医疗002173龙虎榜数据12-07",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，创新医疗因成为日涨幅偏离值达到7%的前5只证券上榜。创新医疗当日收报17.25元，涨跌幅10.01%，偏离值11.04%，换手率2…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948917033.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 17:11",
+          "title": "12月7日龙虎榜净买入额前10个股",
+          "summary": "21财经12月7日电，盘后数据显示，因当日异动登上龙虎榜的个股中，资金净买入最多的前三位分别是电科网安(002268.SZ)、北新建材(000786.SZ)与创新医疗002173.…",
+          "src": "南方财经网",
+          "url": "http://finance.eastmoney.com/a/202612073948958167.html"
+        }
+      ]
+    },
+    {
+      "code": "000536",
+      "name": "华映科技",
+      "pct": 10.08,
+      "vol_ratio": 1.94,
+      "vr5": 1.9350288275,
+      "turnover": 11.75,
+      "amount_yi": 14.16743036,
+      "types": [
+        "涨停(4连板)",
+        "放量突破60日新高"
+      ],
+      "strength": 63.3,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "华映科技:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000536/AN202612071832451915.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 18:03",
+          "title": "4连板华映科技：股票交易异常波动 连续四日涨停累计涨幅46.64%",
+          "summary": "华映科技000536.SZ)公告称，公司股票连续两个交易日(2026年12月4日、12月7日)收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。经自查并向控股股东核实，不存在…",
+          "src": "财联社",
+          "url": "http://finance.eastmoney.com/a/202612073949007160.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "华映科技:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000536/AN202612031832345951.html"
+        }
+      ]
+    },
+    {
+      "code": "000521",
+      "name": "长虹美菱",
+      "pct": 9.96,
+      "vol_ratio": 1.82,
+      "vr5": 1.8152483801,
+      "turnover": 12.96,
+      "amount_yi": 6.24558106,
+      "types": [
+        "涨停(2连板)",
+        "放量突破60日新高"
+      ],
+      "strength": 62.6,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "长虹美菱:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000521/AN202612071832455378.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 20:49",
+          "title": "长虹美菱连续2日收盘涨幅偏离值累计25.40%",
+          "summary": "长虹美菱（000521/200521）发布公告，公司A股股票交易价格连续2个交易日（12月4日、12月7日）收盘价格涨幅累计偏离25.40%。 2026年前三季度，长虹美菱实现收入…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612073949282697.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "长虹美菱:第十一届董事会第四十一次会议决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000521/AN202612071832455016.html"
+        }
+      ]
+    },
+    {
+      "code": "002909",
+      "name": "集泰股份",
+      "pct": -10.02,
+      "vol_ratio": 2.48,
+      "vr5": 2.4821580944,
+      "turnover": 18.37,
+      "amount_yi": 3.77258587,
+      "types": [
+        "跌停",
+        "放量大跌"
+      ],
+      "strength": 62.2,
+      "news": []
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "pct": 10.01,
+      "vol_ratio": 1.53,
+      "vr5": 1.5256563546,
+      "turnover": 14.62,
+      "amount_yi": 43.5532817,
+      "types": [
+        "涨停",
+        "放量突破60日新高"
+      ],
+      "strength": 61.1,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-08",
+          "title": "深圳华强:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000062/AN202612071832455106.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 19:53",
+          "title": "深圳华强连续3个交易日收盘价格涨幅偏离值累计超过 20％",
+          "summary": "12月7日，深圳华强（000062）发布公告，公司股票在12月3日、4日和7日连续3个交易日，收盘价格涨幅偏离值累计超过20%。 2026年前三季度，深圳华强实现收入273.09亿…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612073949097479.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "深圳华强:2026年12月3日投资者关系活动记录表",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000062/AN202612041832388109.html"
+        }
+      ]
+    },
+    {
+      "code": "300741",
+      "name": "华宝股份",
+      "pct": 20.01,
+      "vol_ratio": 0.98,
+      "vr5": 0.9831930517,
+      "turnover": 2.74,
+      "amount_yi": 3.1798704,
+      "types": [
+        "涨停"
+      ],
+      "strength": 61.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "300741华宝股份投资者关系管理信息20261204",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/300741/AN202612041832383142.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:27",
+          "title": "华宝股份300741龙虎榜数据12-07",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，华宝股份因成为日涨幅达到15%的前5只证券上榜。华宝股份当日收报19.55元，涨跌幅20.01%，偏离值20.00%，换手率2.7…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948918896.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 12:19",
+          "title": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓",
+          "summary": "食品饮料行业中，华宝股份（300741）早盘大幅高开，开盘3分钟即“20cm”涨停。 公开资料显示，华宝股份主要从事香精与配料的研发、生产、销售及服务，旗下拥有“华宝”“孔雀”“奕…",
+          "src": "数据宝",
+          "url": "http://finance.eastmoney.com/a/202612073948793192.html"
+        }
+      ]
+    },
+    {
+      "code": "002570",
+      "name": "贝因美",
+      "pct": 7.75,
+      "vol_ratio": 4.74,
+      "vr5": 4.7441062499,
+      "turnover": 7.6,
+      "amount_yi": 3.724305,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 59.5,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "贝因美:关于子公司重大诉讼事项的进展公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002570/AN202612041832387978.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-04 18:47",
+          "title": "贝因美子公司不服一审被驳回诉讼请求 就商标权纠纷提起上诉",
+          "summary": "12月4日，贝因美（002570）发布公告，公司全资子公司杭州贝因美母婴营养品有限公司（以下简称母婴工厂）因侵害商标权、不正当竞争纠纷起诉浙江科露宝食品有限公司等一案，金华市中级人…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612043947813978.html"
+        }
+      ]
+    },
+    {
+      "code": "603030",
+      "name": "全筑股份",
+      "pct": -9.58,
+      "vol_ratio": 3.13,
+      "vr5": 3.1266322936,
+      "turnover": 30.87,
+      "amount_yi": 11.65697026,
+      "types": [
+        "放量大跌",
+        "异常高换手"
+      ],
+      "strength": 59.5,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "全筑股份:关于股票复牌暨风险提示的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603030/AN202612031832341783.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:57",
+          "title": "全筑股份603030龙虎榜数据(12-07)",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，全筑股份因成为有价格涨跌幅限制的日换手率达到20%的前五只证券上榜。全筑股份当日收报2.83元，涨跌幅-9.58%，偏离值30.8…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948941111.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-04 16:57",
+          "title": "全筑股份603030龙虎榜数据(12-04)",
+          "summary": "交易所2026年12月4日公布的交易公开信息显示，全筑股份因成为有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券上榜。全筑股份当日收报3.13元，涨跌幅-10.06%，偏…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612043947717031.html"
+        }
+      ]
+    },
+    {
+      "code": "000786",
+      "name": "北新建材",
+      "pct": 10.03,
+      "vol_ratio": 2.78,
+      "vr5": 2.7755963403,
+      "turnover": 3.24,
+      "amount_yi": 8.63875186,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 58.6,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 18:16",
+          "title": "2.45亿资金抢筹电科网安，机构狂买北新建材 | 龙虎榜",
+          "summary": "其中，机构净买入金额最多的是北新建材（000786.SZ），当日收盘上涨10.03%，换手率为3.24%。 机构净卖出的个股中，金额最多的是茂莱光学（688502.SH），当日收盘…",
+          "src": "21世纪经济报道",
+          "url": "http://finance.eastmoney.com/a/202612073949010176.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:27",
+          "title": "北新建材000786龙虎榜数据(12-07",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，北新建材因成为日涨幅偏离值达到7%的前5只证券上榜。北新建材当日收报16.24元，涨跌幅10.03%，偏离值11.04%，换手率3…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948918395.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 20:33",
+          "title": "知名游资集体卖出华为概念股，机构和拉萨席位接盘买入",
+          "summary": "从主力资金的流向来看，最受青睐的个股分别是电科网安（002268.SZ）、中嘉博创（000889.SZ）和北新建材（000786.SZ），席位净买入金额分别为2.45亿元、1.39…",
+          "src": "21世纪经济报道",
+          "url": "http://finance.eastmoney.com/a/202612073949137425.html"
+        }
+      ]
+    },
+    {
+      "code": "601778",
+      "name": "晶科科技",
+      "pct": 10.04,
+      "vol_ratio": 2.61,
+      "vr5": 2.6124771101,
+      "turnover": 5.27,
+      "amount_yi": 5.65439703,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 58.1,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "晶科科技:关于控股股东部分股份延长质押期限及补充质押的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/601778/AN202612041832385159.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 17:35",
+          "title": "晶科科技12月7日龙虎榜数据",
+          "summary": "晶科科技601778今日涨停，全天换手率5.27%，成交额5.65亿元，振幅10.45%。龙虎榜数据显示，沪股通净买入1876.11万元，营业部席位合计净买入8459.04万元。",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612073948986882.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:57",
+          "title": "晶科科技601778龙虎榜数据12-07",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，晶科科技因成为有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券上榜。晶科科技当日收报2.96元，涨跌幅10.04%，偏离…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948942597.html"
+        }
+      ]
+    },
+    {
+      "code": "000555",
+      "name": "神州信息",
+      "pct": 10.0,
+      "vol_ratio": 1.6,
+      "vr5": 1.6036011626,
+      "turnover": 5.39,
+      "amount_yi": 6.81579012,
+      "types": [
+        "涨停(3连板)",
+        "放量突破60日新高"
+      ],
+      "strength": 58.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "神州信息:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000555/AN202612041832392128.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-04 20:39",
+          "title": "神州信息连续2日收盘价格涨幅偏离值超20%",
+          "summary": "神州信息（000555）发布公告，公司股票在2026年12月3日和12月4日连续2个交易日，收盘价格涨幅偏离值累计超过20%。 2026年前三季度，神州信息实现收入65.79亿元，…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612043948017616.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "神州信息:关于为全资子公司提供担保的进展公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000555/AN202612031832339235.html"
+        }
+      ]
+    },
+    {
+      "code": "600198",
+      "name": "大唐电信",
+      "pct": 4.12,
+      "vol_ratio": 4.16,
+      "vr5": 4.15727818,
+      "turnover": 12.82,
+      "amount_yi": 13.70897661,
+      "types": [
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 57.6,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "大唐电信:大唐电信科技股份有限公司股票交易风险提示公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/600198/AN202612041832390194.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-04 19:59",
+          "title": "大唐电信提示交易风险，抗量子密码芯片尚未产品化",
+          "summary": "大唐电信（600198）发布股票交易风险提示公告，12月4日，公司股票以涨停价收盘，自12月1日收盘以来累计涨幅约33.06%。公司提示投资者注意投资风险，理性投资。 公司表示，近…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612043947886969.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "大唐电信:大唐电信科技股份有限公司第九届董事会第二十八次会议决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/600198/AN202612031832346466.html"
+        }
+      ]
+    },
+    {
+      "code": "002568",
+      "name": "百润股份",
+      "pct": 10.0,
+      "vol_ratio": 2.63,
+      "vr5": 2.6323620031,
+      "turnover": 3.82,
+      "amount_yi": 5.34466034,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 57.6,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "百润股份:关于为全资子公司提供担保额度的进展公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002568/AN202612041832379620.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 15:14",
+          "title": "今日“白黄啤”酒股集体飘红、多股涨停，三季度流通市场仍在磨底",
+          "summary": "今日A股酒业个股迎来集体上涨，会稽山（601579.SH）、百润股份（002568.SZ）、金徽酒（603919.SH）等多股涨停，贵州茅台、五粮液等白酒龙头集体飘红。",
+          "src": "第一财经",
+          "url": "http://finance.eastmoney.com/a/202612073948873990.html"
+        }
+      ]
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "pct": 7.61,
+      "vol_ratio": 1.52,
+      "vr5": 1.5194624234,
+      "turnover": 44.64,
+      "amount_yi": 24.14500069,
+      "types": [
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 56.2,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "证通电子:2026年第六次临时股东会决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002197/AN202612041832386010.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-07 16:26",
+          "title": "证通电子002197龙虎榜数据12-07",
+          "summary": "交易所2026年12月7日公布的交易公开信息显示，证通电子因成为日振幅值达到15%的前5只证券、日换手率达到20%的前5只证券上榜。证通电子当日收报10.89元，涨跌幅7.61%，…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612073948916695.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-05",
+          "title": "证通电子:浙江天册(深圳)律师事务所关于深圳市证通电子股份有限公司2026年第六次临时股东会的法律意见书",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002197/AN202612041832386005.html"
+        }
+      ]
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "pct": 8.71,
+      "vol_ratio": 2.78,
+      "vr5": 2.7844887466,
+      "turnover": 13.13,
+      "amount_yi": 30.49104355,
+      "types": [
+        "放量大涨",
+        "放量突破60日新高"
+      ],
+      "strength": 55.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-04",
+          "title": "东华软件:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002065/AN202612031832347694.html"
+        }
+      ]
+    },
+    {
+      "code": "603737",
+      "name": "三棵树",
+      "pct": 10.01,
+      "vol_ratio": 2.54,
+      "vr5": 2.5423412176,
+      "turnover": 1.26,
+      "amount_yi": 2.53230973,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 55.9,
+      "news": []
+    }
+  ],
+  "notes": [
+    "融资余额最新日期为 2026-11-05（2026-12-07 数据尚未发布）",
+    "行业板块：em 失败（all EM hosts failed: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=1） → 使用 腾讯证券板块排行（proxy.finance.qq.com）",
+    "概念板块：em 失败（all EM hosts failed: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=1） → 使用 腾讯证券板块排行（proxy.finance.qq.com）"
+  ]
+}
