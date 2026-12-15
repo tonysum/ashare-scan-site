@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-15",
+    "data_date": "2026-12-14",
+    "short_score": 58.9,
+    "short_label": "中性",
+    "breadth_score": 38.5,
+    "breadth_label": "偏弱",
+    "valuation_score": 40.2,
+    "valuation_label": "中性",
+    "n_anomalies": 226
+  },
+  {
     "date": "2026-12-14",
     "data_date": "2026-12-11",
     "short_score": 64.2,
