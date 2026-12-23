@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-23",
+    "data_date": "2026-12-22",
+    "short_score": 19.4,
+    "short_label": "冰点",
+    "breadth_score": 19.0,
+    "breadth_label": "冰点",
+    "valuation_score": 36.7,
+    "valuation_label": "偏弱",
+    "n_anomalies": 184
+  },
+  {
     "date": "2026-12-22",
     "data_date": "2026-12-21",
     "short_score": 59.8,
