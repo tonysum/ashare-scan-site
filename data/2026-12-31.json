@@ -1,0 +1,1704 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "data_date": "2026-12-30",
+    "generated_at": "2026-12-31 08:15",
+    "title": "A股盘前量价异动扫描 2026-12-31（基于2026-12-30行情）"
+  },
+  "sentiment": {
+    "short": {
+      "score": 24.8,
+      "label": "偏弱",
+      "color": null,
+      "components": [
+        {
+          "key": "zt",
+          "name": "涨停家数",
+          "value": 41.0,
+          "unit": "家",
+          "weight": 0.2,
+          "score": 31.3,
+          "n_hist": 66
+        },
+        {
+          "key": "dt",
+          "name": "跌停家数",
+          "value": 47.0,
+          "unit": "家",
+          "weight": 0.15,
+          "score": 13.4,
+          "n_hist": 66
+        },
+        {
+          "key": "zbl",
+          "name": "炸板率",
+          "value": 30.51,
+          "unit": "%",
+          "weight": 0.15,
+          "score": 52.2,
+          "n_hist": 66
+        },
+        {
+          "key": "height",
+          "name": "最高连板",
+          "value": 3.0,
+          "unit": "板",
+          "weight": 0.15,
+          "score": 17.9,
+          "n_hist": 66
+        },
+        {
+          "key": "premium",
+          "name": "昨日涨停溢价",
+          "value": -1.249,
+          "unit": "%",
+          "weight": 0.2,
+          "score": 16.4,
+          "n_hist": 66
+        },
+        {
+          "key": "promo",
+          "name": "连板晋级率",
+          "value": 13.33,
+          "unit": "%",
+          "weight": 0.15,
+          "score": 17.9,
+          "n_hist": 66
+        }
+      ],
+      "history": [
+        {
+          "date": "20261203",
+          "score": 57.8
+        },
+        {
+          "date": "20261204",
+          "score": 11.2
+        },
+        {
+          "date": "20261207",
+          "score": 46.9
+        },
+        {
+          "date": "20261208",
+          "score": 74.2
+        },
+        {
+          "date": "20261209",
+          "score": 49.7
+        },
+        {
+          "date": "20261210",
+          "score": 61.0
+        },
+        {
+          "date": "20261211",
+          "score": 64.2
+        },
+        {
+          "date": "20261214",
+          "score": 58.9
+        },
+        {
+          "date": "20261215",
+          "score": 19.9
+        },
+        {
+          "date": "20261216",
+          "score": 21.7
+        },
+        {
+          "date": "20261217",
+          "score": 52.9
+        },
+        {
+          "date": "20261218",
+          "score": 45.7
+        },
+        {
+          "date": "20261221",
+          "score": 59.8
+        },
+        {
+          "date": "20261222",
+          "score": 19.4
+        },
+        {
+          "date": "20261223",
+          "score": 38.3
+        },
+        {
+          "date": "20261224",
+          "score": 52.0
+        },
+        {
+          "date": "20261225",
+          "score": 16.0
+        },
+        {
+          "date": "20261228",
+          "score": 43.0
+        },
+        {
+          "date": "20261229",
+          "score": 55.7
+        },
+        {
+          "date": "20261230",
+          "score": 24.8
+        }
+      ]
+    },
+    "breadth": {
+      "score": 22.4,
+      "label": "偏弱",
+      "color": null,
+      "components": [
+        {
+          "key": "upratio",
+          "name": "上涨家数占比",
+          "value": 24.5,
+          "unit": "%",
+          "extra": "涨1365/跌4131（涨跌比0.33）",
+          "weight": 0.3,
+          "score": 30.9,
+          "n_hist": 48
+        },
+        {
+          "key": "amount",
+          "name": "两市成交额",
+          "value": 12502.0,
+          "unit": "亿",
+          "weight": 0.25,
+          "score": 2.0,
+          "n_hist": 249
+        },
+        {
+          "key": "turn",
+          "name": "平均换手率(中证全指)",
+          "value": 1.32,
+          "unit": "%",
+          "weight": 0.15,
+          "score": 12.8,
+          "n_hist": 249
+        },
+        {
+          "key": "margin",
+          "name": "融资余额(沪深)",
+          "value": 22710.0,
+          "unit": "亿",
+          "extra": "数据日 2026-11-05",
+          "weight": 0.15,
+          "score": 1.2,
+          "n_hist": 249
+        },
+        {
+          "key": "margin_chg",
+          "name": "融资余额日变动",
+          "value": 66.2,
+          "unit": "亿",
+          "weight": 0.15,
+          "score": 70.4,
+          "n_hist": 249
+        }
+      ],
+      "history": []
+    },
+    "valuation": {
+      "score": 50.4,
+      "label": "中性",
+      "color": null,
+      "components": [
+        {
+          "key": "erp",
+          "name": "股债利差(沪深300)",
+          "value": 6.23,
+          "unit": "%",
+          "extra": "PE(TTM) 12.84 → 盈利收益率 7.79% − 10年国债 1.559%；近5年分位 29%（月末序列）；股息率 2.91%，股息率−国债 1.35%",
+          "weight": 0.4,
+          "score": 70.8,
+          "n_hist": 105
+        },
+        {
+          "key": "pe",
+          "name": "沪深300 PE(TTM)分位(5年)",
+          "value": 12.84,
+          "unit": "倍",
+          "extra": "近5年分位 84%",
+          "weight": 0.25,
+          "score": 84.0,
+          "n_hist": 105
+        },
+        {
+          "key": "pos",
+          "name": "沪深300 近3年点位分位",
+          "value": 3950.52,
+          "unit": "点",
+          "extra": "近1年分位 3%（3年区间 3159–5060）",
+          "weight": 0.35,
+          "score": 3.2,
+          "n_hist": 749
+        }
+      ],
+      "history": []
+    }
+  },
+  "sectors": {
+    "industry": {
+      "leaders": [
+        {
+          "name": "乘用车",
+          "pct": 3.47,
+          "amount_yi": 69.8,
+          "turnover": 0.78,
+          "up": 5,
+          "down": null,
+          "n": 8,
+          "leader": "比亚迪",
+          "leader_pct": 5.3
+        },
+        {
+          "name": "航海装备Ⅱ",
+          "pct": 3.38,
+          "amount_yi": 51.1,
+          "turnover": 1.28,
+          "up": 5,
+          "down": null,
+          "n": 10,
+          "leader": "恒力重工",
+          "leader_pct": 4.87
+        },
+        {
+          "name": "电池",
+          "pct": 3.15,
+          "amount_yi": 582.4,
+          "turnover": 3.66,
+          "up": 59,
+          "down": null,
+          "n": 97,
+          "leader": "海科新源",
+          "leader_pct": 19.99
+        },
+        {
+          "name": "航运港口",
+          "pct": 2.89,
+          "amount_yi": 107.1,
+          "turnover": 0.83,
+          "up": 29,
+          "down": null,
+          "n": 34,
+          "leader": "海通发展",
+          "leader_pct": 8.5
+        },
+        {
+          "name": "煤炭开采",
+          "pct": 2.64,
+          "amount_yi": 75.0,
+          "turnover": 0.69,
+          "up": 22,
+          "down": null,
+          "n": 26,
+          "leader": "晋控煤业",
+          "leader_pct": 5.49
+        },
+        {
+          "name": "白酒Ⅱ",
+          "pct": 2.15,
+          "amount_yi": 142.3,
+          "turnover": 1.13,
+          "up": 13,
+          "down": null,
+          "n": 19,
+          "leader": "今世缘",
+          "leader_pct": 3.58
+        },
+        {
+          "name": "炼化及贸易",
+          "pct": 2.07,
+          "amount_yi": 78.3,
+          "turnover": 0.34,
+          "up": 14,
+          "down": null,
+          "n": 30,
+          "leader": "东华能源",
+          "leader_pct": 10.07
+        },
+        {
+          "name": "小金属",
+          "pct": 2.05,
+          "amount_yi": 223.4,
+          "turnover": 3.53,
+          "up": 20,
+          "down": null,
+          "n": 27,
+          "leader": "章源钨业",
+          "leader_pct": 10.01
+        },
+        {
+          "name": "普钢",
+          "pct": 1.84,
+          "amount_yi": 37.0,
+          "turnover": 1.14,
+          "up": 18,
+          "down": null,
+          "n": 22,
+          "leader": "中南股份",
+          "leader_pct": 10.0
+        },
+        {
+          "name": "股份制银行Ⅱ",
+          "pct": 1.74,
+          "amount_yi": 136.1,
+          "turnover": 0.55,
+          "up": 9,
+          "down": null,
+          "n": 9,
+          "leader": "浦发银行",
+          "leader_pct": 3.34
+        }
+      ],
+      "laggards": [
+        {
+          "name": "渔业",
+          "pct": -4.44,
+          "amount_yi": 7.6,
+          "turnover": 6.17,
+          "up": 0,
+          "down": null,
+          "n": 6,
+          "leader": "中水渔业",
+          "leader_pct": -0.67
+        },
+        {
+          "name": "电机Ⅱ",
+          "pct": -4.41,
+          "amount_yi": 51.7,
+          "turnover": 2.53,
+          "up": 0,
+          "down": null,
+          "n": 26,
+          "leader": "江特电机",
+          "leader_pct": -0.47
+        },
+        {
+          "name": "照明设备Ⅱ",
+          "pct": -3.86,
+          "amount_yi": 18.1,
+          "turnover": 3.57,
+          "up": 0,
+          "down": null,
+          "n": 12,
+          "leader": "佛山照明",
+          "leader_pct": -0.22
+        },
+        {
+          "name": "家电零部件Ⅱ",
+          "pct": -3.36,
+          "amount_yi": 62.1,
+          "turnover": 2.59,
+          "up": 2,
+          "down": null,
+          "n": 29,
+          "leader": "长虹华意",
+          "leader_pct": 1.74
+        },
+        {
+          "name": "通用设备",
+          "pct": -3.27,
+          "amount_yi": 496.0,
+          "turnover": 3.62,
+          "up": 16,
+          "down": null,
+          "n": 221,
+          "leader": "理工光科",
+          "leader_pct": 13.19
+        },
+        {
+          "name": "旅游及景区",
+          "pct": -3.12,
+          "amount_yi": 56.7,
+          "turnover": 3.76,
+          "up": 2,
+          "down": null,
+          "n": 25,
+          "leader": "*ST西旅",
+          "leader_pct": 6.2
+        },
+        {
+          "name": "自动化设备",
+          "pct": -2.99,
+          "amount_yi": 272.0,
+          "turnover": 2.58,
+          "up": 4,
+          "down": null,
+          "n": 84,
+          "leader": "智信精密",
+          "leader_pct": 4.73
+        },
+        {
+          "name": "教育",
+          "pct": -2.94,
+          "amount_yi": 13.7,
+          "turnover": 1.62,
+          "up": 2,
+          "down": null,
+          "n": 17,
+          "leader": "全通教育",
+          "leader_pct": 4.46
+        },
+        {
+          "name": "地面兵装Ⅱ",
+          "pct": -2.59,
+          "amount_yi": 18.7,
+          "turnover": 2.04,
+          "up": 1,
+          "down": null,
+          "n": 12,
+          "leader": "中船应急",
+          "leader_pct": 1.19
+        },
+        {
+          "name": "塑料",
+          "pct": -2.58,
+          "amount_yi": 100.4,
+          "turnover": 2.34,
+          "up": 5,
+          "down": null,
+          "n": 73,
+          "leader": "中仑新材",
+          "leader_pct": 6.52
+        }
+      ],
+      "n": 124,
+      "src": "腾讯证券板块排行（proxy.finance.qq.com）",
+      "excluded": []
+    },
+    "concept": {
+      "leaders": [
+        {
+          "name": "波罗的海干散货指数(BDI)",
+          "pct": 2.66,
+          "amount_yi": 56.8,
+          "turnover": 1.19,
+          "up": 6,
+          "down": null,
+          "n": 7,
+          "leader": "中远海能",
+          "leader_pct": 7.65
+        },
+        {
+          "name": "主营聚乙烯",
+          "pct": 2.56,
+          "amount_yi": 39.5,
+          "turnover": 0.15,
+          "up": 6,
+          "down": null,
+          "n": 6,
+          "leader": "华锦股份",
+          "leader_pct": 3.22
+        },
+        {
+          "name": "固液电池",
+          "pct": 1.91,
+          "amount_yi": 219.6,
+          "turnover": 2.26,
+          "up": 12,
+          "down": null,
+          "n": 14,
+          "leader": "恩捷股份",
+          "leader_pct": 10.01
+        },
+        {
+          "name": "后量子密码",
+          "pct": 1.8,
+          "amount_yi": 101.2,
+          "turnover": 17.52,
+          "up": 2,
+          "down": null,
+          "n": 5,
+          "leader": "吉大正元",
+          "leader_pct": 10.02
+        },
+        {
+          "name": "中特估",
+          "pct": 1.69,
+          "amount_yi": 810.7,
+          "turnover": 0.35,
+          "up": 88,
+          "down": null,
+          "n": 100,
+          "leader": "中国一重",
+          "leader_pct": 9.96
+        },
+        {
+          "name": "醋酸",
+          "pct": 1.64,
+          "amount_yi": 5.5,
+          "turnover": 0.64,
+          "up": 3,
+          "down": null,
+          "n": 3,
+          "leader": "华鲁恒升",
+          "leader_pct": 2.02
+        },
+        {
+          "name": "中字头",
+          "pct": 1.62,
+          "amount_yi": 607.9,
+          "turnover": 0.5,
+          "up": 98,
+          "down": null,
+          "n": 135,
+          "leader": "中铁装配",
+          "leader_pct": 19.95
+        },
+        {
+          "name": "有色(钒)",
+          "pct": 1.61,
+          "amount_yi": 22.5,
+          "turnover": 0.85,
+          "up": 8,
+          "down": null,
+          "n": 11,
+          "leader": "惠城环保",
+          "leader_pct": 20.01
+        },
+        {
+          "name": "PTA",
+          "pct": 1.53,
+          "amount_yi": 26.1,
+          "turnover": 0.68,
+          "up": 9,
+          "down": null,
+          "n": 10,
+          "leader": "桐昆股份",
+          "leader_pct": 5.63
+        },
+        {
+          "name": "顺周期",
+          "pct": 1.52,
+          "amount_yi": 821.9,
+          "turnover": 0.35,
+          "up": 68,
+          "down": null,
+          "n": 84,
+          "leader": "恩捷股份",
+          "leader_pct": 10.01
+        }
+      ],
+      "laggards": [
+        {
+          "name": "机器人执行器概念",
+          "pct": -5.96,
+          "amount_yi": 167.0,
+          "turnover": 3.23,
+          "up": 0,
+          "down": null,
+          "n": 18,
+          "leader": "汇川技术",
+          "leader_pct": -2.12
+        },
+        {
+          "name": "华为机器人",
+          "pct": -5.41,
+          "amount_yi": 35.2,
+          "turnover": 4.88,
+          "up": 0,
+          "down": null,
+          "n": 6,
+          "leader": "埃夫特-U",
+          "leader_pct": -3.67
+        },
+        {
+          "name": "空心杯电机",
+          "pct": -5.28,
+          "amount_yi": 26.0,
+          "turnover": 6.27,
+          "up": 0,
+          "down": null,
+          "n": 4,
+          "leader": "田中精机",
+          "leader_pct": -0.02
+        },
+        {
+          "name": "马彩概念",
+          "pct": -4.99,
+          "amount_yi": 12.6,
+          "turnover": 1.47,
+          "up": 0,
+          "down": null,
+          "n": 8,
+          "leader": "中牧股份",
+          "leader_pct": 0.0
+        },
+        {
+          "name": "小鹏概念",
+          "pct": -4.95,
+          "amount_yi": 42.2,
+          "turnover": 2.85,
+          "up": 1,
+          "down": null,
+          "n": 19,
+          "leader": "德赛西威",
+          "leader_pct": 0.05
+        },
+        {
+          "name": "机器人数据采集",
+          "pct": -4.91,
+          "amount_yi": 35.2,
+          "turnover": 5.46,
+          "up": 0,
+          "down": null,
+          "n": 5,
+          "leader": "埃斯顿",
+          "leader_pct": -3.93
+        },
+        {
+          "name": "龙头股",
+          "pct": -4.31,
+          "amount_yi": 681.9,
+          "turnover": 17.47,
+          "up": 12,
+          "down": null,
+          "n": 43,
+          "leader": "启明星辰",
+          "leader_pct": 10.02
+        },
+        {
+          "name": "减速器",
+          "pct": -3.93,
+          "amount_yi": 600.6,
+          "turnover": 3.65,
+          "up": 15,
+          "down": null,
+          "n": 130,
+          "leader": "*ST春兴",
+          "leader_pct": 10.29
+        },
+        {
+          "name": "激光",
+          "pct": -3.7,
+          "amount_yi": 95.8,
+          "turnover": 3.4,
+          "up": 0,
+          "down": null,
+          "n": 21,
+          "leader": "柏楚电子",
+          "leader_pct": -0.53
+        },
+        {
+          "name": "手势识别",
+          "pct": -3.56,
+          "amount_yi": 68.2,
+          "turnover": 2.66,
+          "up": 2,
+          "down": null,
+          "n": 24,
+          "leader": "江南化工",
+          "leader_pct": 0.95
+        }
+      ],
+      "n": 779,
+      "src": "腾讯证券板块排行（proxy.finance.qq.com）",
+      "excluded": [
+        "昨日连板",
+        "证金持股",
+        "上证50",
+        "26三季报业绩反转",
+        "茅指数",
+        "GDR",
+        "红利破净",
+        "MSCI概念",
+        "AH股",
+        "纳入富时罗素",
+        "破净股",
+        "标普道琼斯中国",
+        "社保重仓",
+        "昨日涨停",
+        "养老金持股",
+        "昨日首板",
+        "AB股",
+        "沪股通",
+        "融资融券",
+        "深股通",
+        "26三季报预减",
+        "低价股",
+        "新股与次新股",
+        "高送转",
+        "股权转让",
+        "微盘股概念",
+        "专精特新",
+        "昨日高振幅",
+        "26三季报预增",
+        "QFII重仓",
+        "昨日高换手",
+        "昨日触板"
+      ]
+    }
+  },
+  "overview": {
+    "n": 5577,
+    "n_up": 1365,
+    "n_down": 4131,
+    "n_flat": 81,
+    "limit_up": 49,
+    "limit_down": 67,
+    "zt_pool": 41,
+    "dt_pool": 47,
+    "amount": 12576.4,
+    "n_anomalies": 216,
+    "indices": [
+      {
+        "name": "上证指数",
+        "close": 3583.57,
+        "pct": 0.59,
+        "amount_yi": 5710.5,
+        "date": "20261230"
+      },
+      {
+        "name": "深证成指",
+        "close": 10324.18,
+        "pct": 0.06,
+        "amount_yi": 6791.6,
+        "date": "20261230"
+      },
+      {
+        "name": "创业板指",
+        "close": 2195.34,
+        "pct": -0.19,
+        "amount_yi": 2885.2,
+        "date": "20261230"
+      },
+      {
+        "name": "科创50",
+        "close": 1217.91,
+        "pct": 0.11,
+        "amount_yi": 631.9,
+        "date": "20261230"
+      },
+      {
+        "name": "沪深300",
+        "close": 3950.52,
+        "pct": 0.98,
+        "amount_yi": 3600.9,
+        "date": "20261230"
+      },
+      {
+        "name": "北证50",
+        "close": 758.82,
+        "pct": -1.47,
+        "amount_yi": 75.8,
+        "date": "20261230"
+      }
+    ]
+  },
+  "anomalies": [
+    {
+      "code": "300374",
+      "name": "中铁装配",
+      "pct": 19.95,
+      "vol_ratio": 9.6,
+      "vr5": 9.5994959298,
+      "turnover": 10.78,
+      "amount_yi": 2.35127722,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 126.2,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 16:26",
+          "title": "中铁装配300374龙虎榜数据(12-30",
+          "summary": "交易所2026年12月30日公布的交易公开信息显示，中铁装配因成为日涨幅达到15%的前5只证券上榜。中铁装配当日收报9.08元，涨跌幅19.95%，偏离值20.00%，换手率10.…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612303968008794.html"
+        }
+      ]
+    },
+    {
+      "code": "000151",
+      "name": "中成股份",
+      "pct": 10.0,
+      "vol_ratio": 7.06,
+      "vr5": 7.0649525005,
+      "turnover": 9.43,
+      "amount_yi": 2.62754729,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 98.3,
+      "news": []
+    },
+    {
+      "code": "920122",
+      "name": "中纺标",
+      "pct": 10.74,
+      "vol_ratio": 10.44,
+      "vr5": 10.4404239766,
+      "turnover": 12.23,
+      "amount_yi": 0.95683997,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 93.4,
+      "news": []
+    },
+    {
+      "code": "300557",
+      "name": "理工光科",
+      "pct": 13.19,
+      "vol_ratio": 7.56,
+      "vr5": 7.5594098279,
+      "turnover": 7.03,
+      "amount_yi": 2.16087742,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 92.7,
+      "news": []
+    },
+    {
+      "code": "301292",
+      "name": "海科新源",
+      "pct": 19.99,
+      "vol_ratio": 2.48,
+      "vr5": 2.4830394113,
+      "turnover": 31.58,
+      "amount_yi": 11.31782008,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 90.5,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 16:26",
+          "title": "海科新源301292龙虎榜数据12-30",
+          "summary": "交易所2026年12月30日公布的交易公开信息显示，海科新源因成为日换手率达到30%的前5只证券、日涨幅达到15%的前5只证券上榜。海科新源当日收报45.32元，涨跌幅19.99%…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612303968007871.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 15:31",
+          "title": "反复炸板后“20cm”涨停！301292领涨固态电池概念",
+          "summary": "个股方面，海科新源（301292.SZ）“20cm”涨停，龙蟠科技（603906.SH）斩获4天2板，中国海诚（002116.SZ）、鼎胜新材（603876.SH）、丰元股份（00…",
+          "src": "中国经营报",
+          "url": "http://finance.eastmoney.com/a/202612303967961537.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 12:15",
+          "title": "20cm大阳线！301292，反复炸板后封死",
+          "summary": "12月30日，固态电池概念盘中再度拉升，龙蟠科技走出4天2板，海科新源20cm涨停，鼎胜新材、石大胜华涨停，科恒股份涨超14%，恩捷股份、华盛锂电、当升科技等多股跟涨。 消息面上，…",
+          "src": "华夏时报",
+          "url": "http://finance.eastmoney.com/a/202612303967855525.html"
+        }
+      ]
+    },
+    {
+      "code": "002439",
+      "name": "启明星辰",
+      "pct": 10.02,
+      "vol_ratio": 2.35,
+      "vr5": 2.3488947088,
+      "turnover": 37.59,
+      "amount_yi": 57.29756726,
+      "types": [
+        "涨停(2连板)",
+        "放量大涨",
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 82.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "启明星辰:向特定对象发行股票的股份上市流通提示性公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002439/AN202612301833395075.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 18:42",
+          "title": "8天4板启明星辰：2.83亿股限售股将于2027年1月5日上市流通",
+          "summary": "启明星辰002439.SZ)公告称，公司向特定对象中移资本发行的2.83亿股限售股将于2027年1月5日解除限售并上市流通，占目前公司总股本的23.3704%。",
+          "src": "财联社",
+          "url": "http://finance.eastmoney.com/a/202612303968125219.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "启明星辰:中信建投证券股份有限公司关于启明星辰信息技术集团股份有限公司向特定对象发行股票的股份上市流通的核查意见",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002439/AN202612301833395029.html"
+        }
+      ]
+    },
+    {
+      "code": "603577",
+      "name": "汇金通",
+      "pct": 6.1,
+      "vol_ratio": 9.35,
+      "vr5": 9.3464528886,
+      "turnover": 6.16,
+      "amount_yi": 1.63336446,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 81.7,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "汇金通:汇金通关于为下属子公司提供担保的进展公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603577/AN202612291833305495.html"
+        }
+      ]
+    },
+    {
+      "code": "002040",
+      "name": "南 京 港",
+      "pct": 5.01,
+      "vol_ratio": 8.42,
+      "vr5": 8.421780893,
+      "turnover": 6.67,
+      "amount_yi": 2.54866384,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 79.7,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "南京港:南京港股份有限公司2026年第三次临时股东会决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002040/AN202612301833393542.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "南京港:江苏泰和律师事务所关于南京港股份有限公司2026年第三次临时股东会的法律意见书",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002040/AN202612301833393440.html"
+        }
+      ]
+    },
+    {
+      "code": "000839",
+      "name": "国安股份",
+      "pct": 10.17,
+      "vol_ratio": 4.73,
+      "vr5": 4.7331144033,
+      "turnover": 5.89,
+      "amount_yi": 5.91433061,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 78.6,
+      "news": []
+    },
+    {
+      "code": "601106",
+      "name": "中国一重",
+      "pct": 9.96,
+      "vol_ratio": 5.22,
+      "vr5": 5.2177139319,
+      "turnover": 2.7,
+      "amount_yi": 5.23406954,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 77.7,
+      "news": []
+    },
+    {
+      "code": "605255",
+      "name": "天普股份",
+      "pct": 10.0,
+      "vol_ratio": 4.54,
+      "vr5": 4.5433258853,
+      "turnover": 6.64,
+      "amount_yi": 2.47103366,
+      "types": [
+        "涨停(2连板)",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 77.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "天普股份:天普股份关于控股股东的一致行动人、持股5%以上股东股份被冻结的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/605255/AN202612301833394865.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 16:57",
+          "title": "天普股份605255龙虎榜数据(12-30",
+          "summary": "交易所2026年12月30日公布的交易公开信息显示，天普股份因成为有价格涨跌幅限制的日价格振幅达到15%的前五只证券、非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612303968034484.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "天普股份:天普股份第四届董事会第六次会议决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/605255/AN202612301833394866.html"
+        }
+      ]
+    },
+    {
+      "code": "002221",
+      "name": "东华能源",
+      "pct": 10.07,
+      "vol_ratio": 3.91,
+      "vr5": 3.9071086888,
+      "turnover": 10.37,
+      "amount_yi": 4.19499644,
+      "types": [
+        "涨停",
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 73.5,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "东华能源:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002221/AN202612281833225715.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-29 21:09",
+          "title": "东华能源连续三日跌停 对外担保累计逾期9.37亿元",
+          "summary": "12月28日，东华能源（002221.SZ）开盘后再度一字跌停，截至收盘报2.71元/股。这已是该公司连续第三个交易日跌停。 此前，东华能源于12月23日披露债务逾期及担保进展公告…",
+          "src": "中国经营报",
+          "url": "http://finance.eastmoney.com/a/202612293967058050.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "东华能源:关于股东部分股份解除质押的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002221/AN202612281833225606.html"
+        }
+      ]
+    },
+    {
+      "code": "688809",
+      "name": "强一股份",
+      "pct": -10.56,
+      "vol_ratio": 5.46,
+      "vr5": 5.4563128848,
+      "turnover": 7.15,
+      "amount_yi": 18.86001241,
+      "types": [
+        "放量大跌",
+        "异常高换手"
+      ],
+      "strength": 70.6,
+      "news": []
+    },
+    {
+      "code": "920753",
+      "name": "天纺标",
+      "pct": 5.73,
+      "vol_ratio": 6.7,
+      "vr5": 6.6985946455,
+      "turnover": 5.22,
+      "amount_yi": 0.23543566,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 70.1,
+      "news": []
+    },
+    {
+      "code": "688244",
+      "name": "永信至诚",
+      "pct": -16.62,
+      "vol_ratio": 2.83,
+      "vr5": 2.8318709391,
+      "turnover": 22.96,
+      "amount_yi": 5.87520869,
+      "types": [
+        "放量大跌",
+        "异常高换手"
+      ],
+      "strength": 68.1,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "永信至诚:关于公司实际控制人、董事长被留置的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/688244/AN202612291833321999.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 20:43",
+          "title": "永信至诚董事长被留置",
+          "summary": "近日，永信至诚科技集团股份有限公司（简称“永信至诚”，688244.SH）公告称，公司于近日收到相关监察机关的通知，公司实际控制人、董事长蔡晶晶被有关监察机关留置。 图为公司公告 …",
+          "src": "经济参考网",
+          "url": "http://finance.eastmoney.com/a/202612303968247378.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "永信至诚:股票交易异常波动的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/688244/AN202612291833322000.html"
+        }
+      ]
+    },
+    {
+      "code": "301053",
+      "name": "远信工业",
+      "pct": 19.51,
+      "vol_ratio": 2.71,
+      "vr5": 2.7110083141,
+      "turnover": 17.6,
+      "amount_yi": 5.88599479,
+      "types": [
+        "放量大涨"
+      ],
+      "strength": 67.7,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "远信工业:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/301053/AN202612301833390117.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 20:40",
+          "title": "连续三日股价大涨 远信工业：航天相关项目仍处论证阶段",
+          "summary": "2026年12月30日，远信工业（301053.SZ）大涨19.51%，报28.42元/股，市值达37.48亿元。当日晚间，公司披露股票交易异常波动公告，称12月28日至30日连续…",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612303968263672.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 17:40",
+          "title": "远信工业：火箭控制系统研发等业务尚在论证阶段",
+          "summary": "远信工业30105312月30日发布股票交易异常波动公告，公司于2026年10月将公司全资子公司浙江远能环保设备有限公司更名为浙江远信空天科技有限公司并修改经营范围，于2026年1…",
+          "src": "人民财讯",
+          "url": "http://finance.eastmoney.com/a/202612303968079874.html"
+        }
+      ]
+    },
+    {
+      "code": "920469",
+      "name": "富恒新材",
+      "pct": -15.0,
+      "vol_ratio": 3.61,
+      "vr5": 3.6077500224,
+      "turnover": 10.11,
+      "amount_yi": 0.28613445,
+      "types": [
+        "放量大跌",
+        "异常高换手"
+      ],
+      "strength": 65.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "富恒新材:关于公司及子公司新增部分银行账户资金被冻结的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/920469/AN202612301833385499.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "富恒新材:内部控制整改进展暨股票可能被实施退市风险警示的风险提示公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/920469/AN202612291833317592.html"
+        }
+      ]
+    },
+    {
+      "code": "001257",
+      "name": "盛龙股份",
+      "pct": 9.99,
+      "vol_ratio": 2.9,
+      "vr5": 2.9008276155,
+      "turnover": 16.35,
+      "amount_yi": 4.50365661,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 64.7,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "盛龙股份:投资者关系活动记录表",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/001257/AN202612311833423150.html"
+        }
+      ]
+    },
+    {
+      "code": "000717",
+      "name": "中南股份",
+      "pct": 10.0,
+      "vol_ratio": 3.53,
+      "vr5": 3.5342549953,
+      "turnover": 3.26,
+      "amount_yi": 1.44911552,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 64.6,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "中南股份:北京市中伦(广州)律师事务所关于广东中南钢铁股份有限公司2026年第四次临时股东会的法律意见书",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000717/AN202612301833386611.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "中南股份:2026年第四次临时股东会决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000717/AN202612301833386618.html"
+        }
+      ]
+    },
+    {
+      "code": "002116",
+      "name": "中国海诚",
+      "pct": 10.05,
+      "vol_ratio": 3.5,
+      "vr5": 3.4981759405,
+      "turnover": 1.39,
+      "amount_yi": 0.51094778,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 63.6,
+      "news": [
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 15:31",
+          "title": "反复炸板后“20cm”涨停！301292领涨固态电池概念",
+          "summary": "个股方面，海科新源（301292.SZ）“20cm”涨停，龙蟠科技（603906.SH）斩获4天2板，中国海诚（002116.SZ）、鼎胜新材（603876.SH）、丰元股份（00…",
+          "src": "中国经营报",
+          "url": "http://finance.eastmoney.com/a/202612303967961537.html"
+        }
+      ]
+    },
+    {
+      "code": "000695",
+      "name": "滨海能源",
+      "pct": 10.04,
+      "vol_ratio": 2.86,
+      "vr5": 2.8561073582,
+      "turnover": 12.78,
+      "amount_yi": 3.05306508,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 63.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "滨海能源:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000695/AN202612301833395253.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 16:26",
+          "title": "滨海能源000695龙虎榜数据(12-30",
+          "summary": "交易所2026年12月30日公布的交易公开信息显示，滨海能源因成为连续三个交易日内，涨幅偏离值累计达到20%的证券上榜。滨海能源当日收报11.4元，涨跌幅10.04%，换手率12.…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612303968011318.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "滨海能源:关于子公司融资及相关担保的进展公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000695/AN202612291833307847.html"
+        }
+      ]
+    },
+    {
+      "code": "603876",
+      "name": "鼎胜新材",
+      "pct": 10.04,
+      "vol_ratio": 3.13,
+      "vr5": 3.1294356132,
+      "turnover": 4.93,
+      "amount_yi": 5.53178537,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 62.1,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "鼎胜新材:江苏鼎胜新能源材料股份有限公司关于为全资子公司提供担保的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603876/AN202612291833307596.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 11:03",
+          "title": "突然拉升！603876，强势封涨停",
+          "summary": "12月30日早盘，固态电池概念局部异动，鼎胜新材603876拉升并封涨停，截至发稿，封单超15万手；中仑新材、尚水智能、恩捷股份、科恒股份、宁德时代、新宙邦跟涨。",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612303967813388.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "鼎胜新材:江苏鼎胜新能源材料股份有限公司关于为全资子公司提供担保的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603876/AN202612281833222749.html"
+        }
+      ]
+    },
+    {
+      "code": "002212",
+      "name": "天融信",
+      "pct": 1.76,
+      "vol_ratio": 3.52,
+      "vr5": 3.522535161,
+      "turnover": 47.87,
+      "amount_yi": 61.08316828,
+      "types": [
+        "异常高换手",
+        "放量突破60日新高"
+      ],
+      "strength": 61.8,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "天融信:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002212/AN202612291833309034.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 16:26",
+          "title": "天融信002212龙虎榜数据12-30",
+          "summary": "交易所2026年12月30日公布的交易公开信息显示，天融信因成为日换手率达到20%的前5只证券上榜。天融信当日收报10.43元，涨跌幅1.76%，偏离值47.87%，换手率47.8…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612303968011218.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 15:58",
+          "title": "002212热度第一！涨停板被砸开 巨量换手 股民吵翻了：“明天反包就是跨年第一龙”“到此为止了” ...",
+          "summary": "12月30日，天融信（002212）早盘高开后快速冲高触及涨停，资金抢筹情绪一度拉满，但涨停没能稳住，随后分歧持续发酵，股价逐步震荡回落，全天大幅震荡，截至收盘，涨1.76%，报1…",
+          "src": "华夏时报",
+          "url": "http://finance.eastmoney.com/a/202612303968432549.html"
+        }
+      ]
+    },
+    {
+      "code": "920974",
+      "name": "凯大催化",
+      "pct": -12.65,
+      "vol_ratio": 3.45,
+      "vr5": 3.4507301801,
+      "turnover": 13.88,
+      "amount_yi": 0.39344796,
+      "types": [
+        "放量大跌",
+        "异常高换手"
+      ],
+      "strength": 61.5,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "凯大催化:股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/920974/AN202612291833318376.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-29 17:07",
+          "title": "凯大催化龙虎榜数据（12月29日）",
+          "summary": "凯大催化（920974）今日下跌23.10%，全天换手率16.02%，成交额4934.10万元，振幅16.38%。龙虎榜数据显示，营业部席位合计净卖出191.90万元。 北交所公开…",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612293966841626.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-29 16:35",
+          "title": "凯大催化920974龙虎榜数据(12-29",
+          "summary": "交易所2026年12月29日公布的交易公开信息显示，凯大催化因成为当日收盘价跌幅达到-20%的前5只股票、北交所股票连续3个交易日内日收盘价涨跌幅偏离值累计达到+40%(-40%)…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612293966815562.html"
+        }
+      ]
+    },
+    {
+      "code": "002812",
+      "name": "恩捷股份",
+      "pct": 10.01,
+      "vol_ratio": 3.01,
+      "vr5": 3.0067443084,
+      "turnover": 4.66,
+      "amount_yi": 16.16024601,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 60.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "恩捷股份:关于公司合并报表范围内提供担保的进展公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002812/AN202612291833306487.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-31 07:01",
+          "title": "上证早知道｜002812 机构净买入7415万元；603311 子公司签超31亿元算力合同；601390 中标超700亿元大工程",
+          "summary": "资金观潮 ○机构席位净买入恩捷股份 12月30日交易公开信息显示，恩捷股份（002812）获机构席位净买入7415.00万元，占总成交额比例4.59%。",
+          "src": "上海证券报",
+          "url": "http://finance.eastmoney.com/a/202612313968532811.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 16:26",
+          "title": "恩捷股份002812龙虎榜数据12-30",
+          "summary": "交易所2026年12月30日公布的交易公开信息显示，恩捷股份因成为日涨幅偏离值达到7%的前5只证券上榜。恩捷股份当日收报43.29元，涨跌幅10.01%，偏离值10.54%，换手率…",
+          "src": "东方财富Choice数据",
+          "url": "http://finance.eastmoney.com/a/202612303968009956.html"
+        }
+      ]
+    },
+    {
+      "code": "300779",
+      "name": "惠城环保",
+      "pct": 20.01,
+      "vol_ratio": 0.88,
+      "vr5": 0.8840939485,
+      "turnover": 4.53,
+      "amount_yi": 3.54331127,
+      "types": [
+        "涨停(2连板)"
+      ],
+      "strength": 60.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "惠城环保:股票交易异常波动的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/300779/AN202612301833397701.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 22:31",
+          "title": "300779，实控人解除留置！股价已2连涨停",
+          "summary": "12月30日晚间，惠城环保300779发布公告称，公司当天收到张新功通知，相关监察机关已解除对其的留置措施。目前，张新功已能正常履行公司董事的职责，公司生产经营情况正常。",
+          "src": "证券时报网",
+          "url": "http://finance.eastmoney.com/a/202612303968412963.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "惠城环保:关于惠城转债可能满足赎回条件的提示性公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/300779/AN202612301833397694.html"
+        }
+      ]
+    },
+    {
+      "code": "002105",
+      "name": "信隆健康",
+      "pct": 10.02,
+      "vol_ratio": 2.91,
+      "vr5": 2.9075901239,
+      "turnover": 6.47,
+      "amount_yi": 1.14867871,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 60.9,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "信隆健康:关于2023年限制性股票激励计划第二个解除限售期解除限售条件未成就相关的部分限制性股票回购注销完成的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/002105/AN202612281833223377.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 10:47",
+          "title": "信隆健康：完成回购注销174万股限制性股票",
+          "summary": "12月29日，信隆健康（002105）发布公告，公司2023年限制性股票激励计划第二个解除限售期解除限售条件未成就相关的部分限制性股票已完成回购注销。 因第二个解除限售期的公司层面…",
+          "src": "财中社",
+          "url": "http://finance.eastmoney.com/a/202612303967802833.html"
+        }
+      ]
+    },
+    {
+      "code": "603026",
+      "name": "石大胜华",
+      "pct": 10.01,
+      "vol_ratio": 2.65,
+      "vr5": 2.6507270463,
+      "turnover": 9.4,
+      "amount_yi": 10.10066186,
+      "types": [
+        "涨停",
+        "放量大涨"
+      ],
+      "strength": 60.0,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "石大胜华:申万宏源证券承销保荐有限责任公司关于石大胜华2026年度与关联方之间关联交易确认及2027年度日常关联交易预计的核查意见",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603026/AN202612291833314902.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-30",
+          "title": "石大胜华:石大胜华关于确认公司2026年度与关联方之间关联交易及2027年度日常关联交易预计情况的公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/603026/AN202612291833314901.html"
+        }
+      ]
+    },
+    {
+      "code": "300214",
+      "name": "日科化学",
+      "pct": 7.89,
+      "vol_ratio": 4.73,
+      "vr5": 4.728447048,
+      "turnover": 8.21,
+      "amount_yi": 2.54083717,
+      "types": [
+        "放量大涨",
+        "异常高换手"
+      ],
+      "strength": 59.9,
+      "news": []
+    },
+    {
+      "code": "000590",
+      "name": "古汉医药",
+      "pct": 9.95,
+      "vol_ratio": 2.74,
+      "vr5": 2.7364526862,
+      "turnover": 6.88,
+      "amount_yi": 1.32813012,
+      "types": [
+        "涨停(2连板)",
+        "放量大涨"
+      ],
+      "strength": 59.5,
+      "news": [
+        {
+          "kind": "公告",
+          "date": "2026-12-31",
+          "title": "古汉医药:公司股票交易异常波动公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000590/AN202612301833402568.html"
+        },
+        {
+          "kind": "新闻",
+          "date": "2026-12-30 21:55",
+          "title": "股价异动，古汉医药称不存在应披露而未披露的事项",
+          "summary": "北京商报讯（记者董亮实习记者胡庆姝）12月30日晚间，古汉医药（000590）披露公告称，公司股票连续两个交易日（2026年12月29日、2026年12月30日）收盘价格涨幅累计偏…",
+          "src": "北京商报",
+          "url": "http://finance.eastmoney.com/a/202612303968352090.html"
+        },
+        {
+          "kind": "公告",
+          "date": "2026-12-29",
+          "title": "古汉医药:2026年第二次临时股东会决议公告",
+          "summary": "",
+          "src": null,
+          "url": "https://data.eastmoney.com/notices/detail/000590/AN202612281833230212.html"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "融资余额最新日期为 2026-11-05（2026-12-30 数据尚未发布）",
+    "行业板块：em 失败（all EM hosts failed: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=1） → 使用 腾讯证券板块排行（proxy.finance.qq.com）",
+    "概念板块：em 失败（all EM hosts failed: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=1） → 使用 腾讯证券板块排行（proxy.finance.qq.com）"
+  ]
+}
